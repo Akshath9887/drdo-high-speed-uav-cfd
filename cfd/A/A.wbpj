@@ -1,0 +1,1321 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Storage>
+  <Project Version="25.2.1.0">
+    <base-designpoint-name valType="String">0</base-designpoint-name>
+    <timestamp-max valType="Int64">4752</timestamp-max>
+    <framework-build-version valType="String">25.2.172.0</framework-build-version>
+    <external-version-string valType="String">2025 R2</external-version-string>
+    <last-saved-utc valType="String">07/04/2026 19:31:57</last-saved-utc>
+    <managed-categories valType="String">[report, misc, progress]</managed-categories>
+    <expression-scope-container valType="String">Parameters</expression-scope-container>
+    <project-type valType="String">WB2</project-type>
+    <project-id valType="String">35abe2e9-4a71-4a73-bdbf-36a34d91270d</project-id>
+    <ReferenceCache>
+      <ProjectReferenceList>
+        <ReferenceList valType="String">{
+"d70d408e-f2dd-4389-9212-1b28dda19e2c": "/FileContainer/FileReference:F12",
+"60580cc0-5ebe-4124-9100-7251d0b18dea": "/FileContainer/FileReference:F1",
+"503a3a36-fe59-4394-87cd-8ff52aec6c28": "/FileContainer/FileReference:F2",
+"f2f29cae-3090-41a4-a960-d1b81a0c4503": "/FileContainer/FileReference:F3",
+"f94fecc7-87ab-4179-b983-f82454ad2388": "/FileContainer/FileReference:F4",
+"7392cea3-ca60-4372-a3ea-5a6b10e4cf3a": "/FileContainer/FileReference:F5",
+"3025aa9e-cb7f-4c0d-8aec-cbf0a6b18edf": "/FileContainer/FileReference:F6",
+"ec2efc96-a627-4fc3-910a-8d3d14aee162": "/FileContainer/FileReference:F7",
+"0efe1ee9-a2ba-46d2-b7ac-6d664e0e564c": "/FileContainer/FileReference:F8",
+"4a869025-8da2-4505-b398-6685c21380ab": "/FileContainer/FileReference:F9",
+"b18247f3-7fec-44de-b4a9-f1cb3ea17704": "/FileTypesContainer/FileType:GeometryFileType",
+"1550df30-114a-43fa-8a80-2245fcf645e5": "/FileTypesContainer/FileType:project",
+"0a78283f-511a-40cc-acfa-b16718241365": "/FileTypesContainer/FileType:ACTDatabase",
+"8614e4d1-fb9d-40d9-b7ed-44dfe2c9de28": "/Schematic/Component:Geometry",
+"778c1d6c-7261-4cce-99db-1782c64b9b99": "/Schematic/Component:Mesh",
+"a64c324b-9758-4929-8f02-37fe1741f3ec": "/Schematic/Component:Setup",
+"09e75b5a-7dd0-4ddb-8236-8ca34e576a10": "/Schematic/Component:Solution",
+"e88204f0-7449-4657-a5d9-19f977ab616c": "/Schematic/Component:Results",
+"e7784d2e-83af-4443-bf84-1aa232ad3c48": "/Schematic/Template:Fluid Flow with Fluent Meshing",
+"103bbd73-115d-4f4c-a563-aa8dd0928c11": "/Schematic/System:FFF 1",
+"041bf285-a959-4a1d-bdb3-bad97357d1e0": "/Schematic/Component:Geometry 1",
+"e90db0f8-e28f-486a-a5af-69c24b776a89": "/Schematic/Component:Mesh 1",
+"bc0971d2-d642-4ea0-9268-64f7325570c2": "/Schematic/Component:Setup 1",
+"b49af633-a1d2-4da6-8f7c-7b6e40fd2ca0": "/Schematic/Component:Solution 1",
+"ed1f0a45-8b74-4126-98ea-dcaef31f3d7c": "/Schematic/Component:Results 1",
+"619d205c-a8fe-41cd-8e06-779a35863318": "/Schematic/System:FFF 2",
+"58bfdf16-67f2-430f-94b3-01031fbb8c2d": "/Schematic/Component:Geometry 2",
+"9424a04b-538e-4288-b33f-1b2084339a61": "/Schematic/Component:Mesh 2",
+"484cb1c7-3ee6-4d2b-a612-0622430a7c0b": "/Schematic/Component:Setup 2",
+"52861817-808e-4521-ade6-4823b948db15": "/Schematic/Component:Solution 2",
+"6ccd0fb4-5644-45a3-ae28-17289fecb1bb": "/Schematic/Component:Results 2",
+"16f627b4-bd7f-44cb-b227-cd41224a30c6": "/Schematic/Component:Geometry 3",
+"9fa437dd-6121-40f6-9ecd-86ea74997ebb": "/Schematic/Component:Mesh 3",
+"ec40c355-a265-4b9c-b6e6-83ab1060855c": "/Schematic/Component:Setup 3",
+"0b7af747-3203-4a3d-8505-2e0387d797cf": "/Schematic/Component:Solution 3",
+"efe05e40-19ac-43bd-9ce2-26fe4583ac00": "/Schematic/Component:Results 3",
+"6cdfdc60-6d28-4957-97a0-e3d13d56ed13": "/Schematic/System:FFF 4",
+"98c3bb84-4a8c-4081-adb4-6afa66e018e9": "/Schematic/Component:Geometry 4",
+"4c209fa2-b730-49bb-bb35-927c5ab50039": "/Schematic/Component:Mesh 4",
+"0c352167-2423-4c38-80b8-dd4e216a5707": "/Schematic/Component:Setup 4",
+"635deb36-7248-453f-8e43-1beb7c4269fe": "/Schematic/Component:Solution 4",
+"db83f955-0295-422c-929f-a49edfcb6052": "/Schematic/Component:Results 4",
+"8893dbbf-2ec4-4d8b-9ddc-d99f10ec6ab9": "/Schematic/System:FFF 5",
+"d36e003f-8a04-4aa9-92a7-6ae59ae56b38": "/Schematic/Component:Geometry 5",
+"61188401-949f-41a2-a1c7-4786400e00fd": "/Schematic/Component:Mesh 5",
+"332540a8-08e0-44cf-9b3c-1e8904d4dc8c": "/Schematic/Component:Setup 5",
+"3caac5e3-7d57-47ac-807b-11307d630fae": "/Schematic/Component:Solution 5",
+"8475435b-24e6-4f5f-902e-bbc0cececc99": "/Schematic/Component:Results 5",
+"a83399da-e5bb-4640-ae35-1accf7cac3da": "/Schematic/Component:Geometry 6",
+"edd52c58-e534-4bc1-922f-6b7e99fd3f59": "/Schematic/Component:Mesh 6",
+"ea3c759e-6c03-4db9-b505-3314c2c4443e": "/Schematic/Component:Setup 6",
+"e3a81946-6726-4e11-97dd-bdb32f7b63f2": "/Schematic/Component:Solution 6",
+"c77eb625-663b-4aec-9f5a-e147bdbca035": "/Schematic/Component:Results 6",
+"ee4ac41a-ca8c-484b-a23d-a8bf28df3c0e": "/Schematic/System:FFF 7",
+"783f3f6e-5bf8-47a1-b926-558ab7dce32b": "/Schematic/Component:Geometry 7",
+"29dccac6-0bd2-45ac-8448-b1ba86d3f2ee": "/Schematic/Component:Mesh 7",
+"617f1225-62d6-4f5f-b37d-488391da8b16": "/Schematic/Component:Setup 7",
+"c10574df-4d6d-43ef-a093-92687da4c1f2": "/Schematic/Component:Solution 7",
+"eefa6ed2-bbc1-4aa4-b878-f3d1370c4ed6": "/Schematic/Component:Results 7",
+"64256fc9-095a-4c82-9f65-dbb862a95a4f": "/Schematic/System:FFF 8",
+"88fddc90-0bd2-44b6-bd61-c911e03af61a": "/Schematic/Component:Geometry 8",
+"30ed216d-e62e-44c7-8777-c5352ae2181e": "/Schematic/Component:Mesh 8",
+"e9dc2590-ec00-4349-9d22-4f4a00b90e4d": "/Schematic/Component:Setup 8",
+"82a801e9-08f3-4709-86c1-67fb5d4b3bc7": "/Schematic/Component:Solution 8",
+"95aff696-f68e-462d-9883-9c298f0f86dd": "/Schematic/Component:Results 8",
+"0db857fd-805d-4372-a353-94334e5b625a": "/Schematic/Template:Fluid Flow (CFX)",
+"cb389a03-871d-4ec4-b61d-89937605177f": "/Schematic/Template:Static Structural (ANSYS)",
+"5eead5b9-1fa3-42f4-b501-b4be9c8ecdd5": "/Schematic/Template:Fluid Flow",
+"12231855-77e4-4eab-ae0e-cb2e2e4a6420": "/Schematic/Template:Steady-State Thermal (ANSYS)",
+"0a13f3f6-2254-43b7-9fe9-7dc980114125": "/Schematic/Template:Modal (ANSYS)",
+"9658aca2-17cc-4572-b712-839a98b77aed": "/Schematic/Template:Random Vibration (ANSYS)",
+"47533e8e-03ea-4313-8e1e-09b230a4ef27": "/Schematic/Template:Response Spectrum (ANSYS)",
+"59f75a45-544d-477c-9e61-d42be0f74122": "/Schematic/Template:Transient Thermal (ANSYS)",
+"40b9662c-ef41-4b79-9658-e5bd5adfe6e5": "/Schematic/ComponentTemplate:GeometryCellTemplate",
+"5f008643-a162-43e7-a0ac-ffdf462fefb9": "/Schematic/System:FFF",
+"5e17de7c-2724-418a-b317-251a34503ff6": "/Schematic/ComponentTemplate:FluentTGridCellTemplate",
+"bf374823-d937-4ea7-ba19-fa644049a1a9": "/Schematic/ComponentTemplate:FluentSetupCellTemplate",
+"91d39d7e-2254-434b-a8fa-0c95f5d001cc": "/Schematic/ComponentTemplate:FluentResultsCellTemplate",
+"89420910-743e-4619-a8fd-0a383a2777ea": "/Schematic/ComponentTemplate:CFDPostTemplate",
+"e4dd69ff-92b0-4461-a909-5e4564269d9f": "/Schematic/System:FFF 3",
+"07bfbfed-8c61-44e9-ae5e-cdb426c5c83b": "/Schematic/System:FFF 6",
+"5d48038b-cdeb-4ace-b4f7-d154dbbb5da8": "/FileContainer/FileReference:F13",
+"3dafa3d0-25e0-4e1b-9788-be3682f6ede2": "/FileContainer/FileReference:F14",
+"c09dac8a-e3c0-4f3f-8fd0-720f307b0a6d": "/FileContainer/FileReference:F15",
+"e36e0379-36e0-47a3-9974-6eb334cf2b8d": "/FileContainer/FileReference:F16",
+"fb4cce82-132f-4b38-b154-61ed16ea8e02": "/FileContainer/FileReference:F17",
+"ddd5ad78-8e05-4e5d-8625-ce421ea4d71b": "/FileContainer/FileReference:F18",
+"42a349f5-72e5-4304-9b1b-55332095177c": "/FileContainer/FileReference:F19",
+"5c509b8c-8217-41ed-88de-60efcc5aac0f": "/FileContainer/FileReference:F20",
+"09356fe4-3c6d-4919-b779-0efbde7c607e": "/FileContainer/FileReference:F21",
+"fc4c2e9b-05bc-4f5b-a4e2-b38716da8bbb": "/FileContainer/FileReference:F23",
+"21ba1822-5eda-4021-8a35-ce37402b189b": "/FileContainer/FileReference:F22",
+"3776c8a8-ef86-40ef-8729-77bd54bfff51": "/FileContainer/FileReference:F24",
+"c79e1a96-c5f2-413e-a69c-ca8cb5c34879": "/FileContainer/FileReference:F27",
+"3e422fee-b3f0-4b1f-910b-5a69c8b6def9": "/FileContainer/FileReference:F28",
+"f57ecc62-d12f-422b-8e06-655729bb78cf": "/FileContainer/FileReference:F26",
+"daf608c7-ce7e-44fc-9ea4-9a3da532d97c": "/FileContainer/FileReference:F25",
+"ce43c6b8-e333-43e1-ba95-42f13f84fa00": "/FileContainer/FileReference:F29",
+"fa6438e1-609a-4896-b6e2-0c0155102b89": "/FileContainer/FileReference:F31",
+"c8d40b2e-4133-49fa-b983-033c504d2974": "/FileContainer/FileReference:F30",
+"38941675-dde6-4e5d-9bd2-07e33cd8eaf5": "/FileContainer/FileReference:F32",
+"4609e370-6965-4e89-98f9-d51f3a694a24": "/FileContainer/FileReference:F35",
+"68477867-d1e3-4254-b324-d229bd4644de": "/FileContainer/FileReference:F36",
+"21e4f161-c2e8-4673-aeea-96c783b826b7": "/FileContainer/FileReference:F34",
+"449d7b85-79e3-4aa5-bad0-210d5c757ddc": "/FileContainer/FileReference:F33",
+"a5a00d1c-ee1c-4e88-ad89-f815dee87e04": "/FileContainer/FileReference:F37",
+"ba9ada2b-928d-4e33-a4a3-e083d0ebdf94": "/FileContainer/FileReference:F39",
+"4ac58e1b-7d5b-4fda-9d4f-4b461efdcaf1": "/FileContainer/FileReference:F38",
+"da303900-bdb4-4068-9ae4-de70311a52ed": "/FileContainer/FileReference:F42",
+"7b0f7e48-d7cc-4794-817d-a064cf945fc0": "/FileContainer/FileReference:F44",
+"386e878f-da18-4531-8c97-bfd1d340ece7": "/FileContainer/FileReference:F45",
+"c97038f7-2b85-4bf3-9eff-f99ace619670": "/FileContainer/FileReference:F43",
+"f126037d-102b-4be9-b6bb-af41a41eea63": "/FileContainer/FileReference:F41",
+"c45bfc8f-36dc-4c69-b58e-505aa4d3de1d": "/FileContainer/FileReference:F46",
+"14b7d0cc-1824-441f-b7a7-4ecf41e15da8": "/FileContainer/FileReference:F48",
+"2b1ec592-8632-47e8-aa12-4c1f323c0066": "/FileContainer/FileReference:F47",
+"53dd22dd-6d3b-4e21-a958-b6e226a75e52": "/FileContainer/FileReference:F49",
+"0d18b77c-9bef-4637-9b8a-d27d8eb2d93f": "/FileContainer/FileReference:F52",
+"39486c49-e292-49e3-8760-7b49c2c668d8": "/FileContainer/FileReference:F53",
+"d0d4211b-e7c4-4410-9ae5-25f9390c5667": "/FileContainer/FileReference:F51",
+"cb1a8f61-8b65-433c-95aa-ecd2dfaf447a": "/FileContainer/FileReference:F50",
+"3a9ece6c-bbe2-4833-99dd-037a57fad51a": "/FileContainer/FileReference:F54",
+"d0db341e-2289-4a0d-b039-ff81b01e1040": "/FileContainer/FileReference:F56",
+"d729cbb0-b786-4112-8ab5-61a1da6623b8": "/FileContainer/FileReference:F55",
+"df68c47c-67ca-4e33-bca7-b503acfa216e": "/FileContainer/FileReference:F57",
+"0948df51-0fc8-4a73-9fad-7c145b5ba09e": "/FileContainer/FileReference:F60",
+"1b479da1-af40-4657-aaa6-d790ffdaf52b": "/FileContainer/FileReference:F61",
+"98d2d6b8-8e90-4fc2-abe4-c8da35aed8da": "/FileContainer/FileReference:F59",
+"bf358266-315b-43ca-99b0-acb352773876": "/FileContainer/FileReference:F58",
+"297c5906-a783-46eb-8995-bb875c222a41": "/FileContainer/FileReference:F62",
+"8ada6f1d-891a-40b2-b541-0d7e6e5d512a": "/FileContainer/FileReference:F64",
+"89c4a394-6788-4834-b1ab-2aebc1faa23c": "/FileContainer/FileReference:F63",
+"07bb4b21-36fe-48e1-9f1b-d71a8e7725e9": "/FileContainer/FileReference:F65",
+"a0bc8e7f-97a5-464f-aa44-84cd9715c4e5": "/FileContainer/FileReference:F68",
+"3f8e99ff-6732-4b72-8352-e569c2c55ba9": "/FileContainer/FileReference:F69",
+"5d5762ec-2065-437f-96c2-f6839243f7fd": "/FileContainer/FileReference:F67",
+"326b9a6f-e267-48dd-b39b-be10ec6c373e": "/FileContainer/FileReference:F66",
+"a3994133-6536-4011-93be-0553f181c548": "/FileContainer/FileReference:F70",
+"3661ef0b-de0e-4676-a11b-1f64a72558ea": "/FileContainer/FileReference:F72",
+"a2a1e58c-9375-4f63-b1e5-fb52c00f14c0": "/FileContainer/FileReference:F71",
+"c9f56aac-0d58-4938-b011-a542c47591d7": "/FileContainer/FileReference:F73",
+"c0647f4b-9a1f-4a9d-bb35-b414f6b7424c": "/FileContainer/FileReference:F76",
+"db999488-3087-4931-aff6-967e40225140": "/FileContainer/FileReference:F75",
+"a043d2fc-9354-4a73-87d0-48b7693c21a8": "/FileContainer/FileReference:F74",
+"bc30ac08-7e98-49f1-bea6-987474525c2c": "/FileContainer/FileReference:F77",
+"48ffbc0f-0ae2-4e8f-a18a-70039c63040e": "/FileContainer/FileReference:F79",
+"4baad63d-b73e-4266-b7fc-164849dcd498": "/FileContainer/FileReference:F78",
+"8c424665-861a-46d2-b477-61a834f2f050": "/FileContainer/FileReference:F80",
+"ec3dfdad-51ab-4141-9c8e-484ca18aa7ee": "/FileContainer/FileReference:F83",
+"bbde1464-48e2-461b-ba66-752c82bc6d41": "/FileContainer/FileReference:F84",
+"c74008f6-e193-45d1-98db-4464492acc3d": "/FileContainer/FileReference:F82",
+"a5043cdf-1873-48f4-8fe7-2257953811e0": "/FileContainer/FileReference:F81",
+"5931336f-581a-4bd6-9dee-4ffdbd90b1b2": "/FileContainer/FileReference:F85",
+"1430d959-f4e1-4bd9-aca7-f7aa68aca71d": "/FileContainer/FileReference:F87",
+"18a69538-4c96-4124-a603-4e8c79db8aef": "/FileContainer/FileReference:F86",
+"db54766c-9d2f-4d28-81d5-a466dd22b76b": "/FileContainer/FileReference:F88",
+"93de27bc-04c4-41fb-af0e-c1c1bb96da1c": "/FileContainer/FileReference:F91",
+"69c60a76-0141-4092-a36f-1ac5ca0873aa": "/FileContainer/FileReference:F92",
+"c8292c43-56de-40c7-8156-45f50f18c4a5": "/FileContainer/FileReference:F90",
+"645b39f1-cfec-417e-89ba-e44b2c54c888": "/FileContainer/FileReference:F89",
+"40316b41-25be-472a-89d6-4747ba18650c": "/FileContainer/FileReference:F94",
+"430f476e-48ce-4d42-820d-bcd674158a7c": "/FileContainer/FileReference:F93",
+"ed47e44d-dd4d-4db0-b080-08de060ff886": "/FileTypesContainer/FileType:CFFMesh",
+"5928b2f3-a6e1-4aff-a75e-8fa0c0374eb8": "/FileTypesContainer/FileType:FLUENTBc",
+"12065538-30b4-40df-be88-87dfc9c6acac": "/FileTypesContainer/FileType:FLUENTCase",
+"fc9b60d4-9f50-4899-88f4-7c47b6b4972b": "/FileTypesContainer/FileType:FLUENTReportDefFiles",
+"ad222571-0bda-46a2-a54d-4868e9aaec49": "/FileTypesContainer/FileType:InterpolateDataFile",
+"d1bdbb54-20ca-4d61-8279-cd1899f8668e": "/FileTypesContainer/FileType:FluentResidualFile",
+"6a2a88a4-ec10-431a-a636-6e02fb742792": "/FileTypesContainer/FileType:FLUENTData",
+"a0e49351-8012-43e6-8096-dab5546464a4": "/Schematic/System:FFF 9",
+"fba34465-7d7d-46b3-b8c7-b49df8b27d6c": "/Schematic/Component:Geometry 9",
+"e14082b7-1888-4c34-9057-0c3be07aabc9": "/Schematic/Component:Mesh 9",
+"d6f0d5e2-1bbd-4c53-b7a7-45541244aea8": "/Schematic/Component:Setup 9",
+"5f9c7130-c847-4753-a04f-4a95f4f1e3a1": "/Schematic/Component:Solution 9",
+"1b20d7f4-2cc4-436b-b81a-6a4fb13954e9": "/Schematic/Component:Results 9",
+"e00747b4-4ce5-4d38-b84e-f94e80f2bd93": "/FileContainer/FileReference:F95",
+"f0870111-6d1e-4cd5-b0f7-960afcf89177": "/FileContainer/FileReference:F97",
+"6ffb302e-0fa7-4cd7-8776-08f313262df3": "/FileContainer/FileReference:F96",
+"3f070a50-3463-4884-8a8c-97cca2fdb823": "/FileContainer/FileReference:F98",
+"d8d9b60b-2242-46fa-8c1a-a5337bd4f518": "/FileContainer/FileReference:F101",
+"58d7bc89-6f3a-48cc-ba41-b037860fcbdd": "/FileContainer/FileReference:F102",
+"a06c69a5-4d6c-4081-b80c-348f57cd0fce": "/FileContainer/FileReference:F100",
+"b9efb44c-efde-470a-9530-4559aec18c32": "/FileContainer/FileReference:F99"
+}</ReferenceList>
+      </ProjectReferenceList>
+      <DesignPointReferenceListCollection>
+        <DesignPointReferenceList Name="0">
+          <ReferenceList valType="String">{
+"b4aadd44-212e-42a9-b2de-824d97880614": "/Geometry/Geometry:GeometryDataObject",
+"49c3bc0a-8c79-4bfa-8a8b-c7cc3e1518f9": "/Mesh/FluentTGridMesh:TGridDataProvider",
+"b35b36dc-12e0-4903-a007-922ba5c0ad15": "/Solution/FluentSolutionProperties:SolutionData",
+"65566865-86eb-4a80-8495-631f26a48f7a": "/Setup/SetupData:SetupData",
+"0449bcdf-438b-4590-a8c4-273b396251c1": "/Solution/FluentSolution:SolutionDataProvider",
+"f6d2b8e7-f6ac-443a-a536-c16ae306ee55": "/Results/SolutionDataLink:SolutionDataProvider",
+"5dc333d2-47ab-49e2-8e32-6a5c90855889": "/Results/CFDResults:Results Source",
+"623a388c-e5d4-4e21-bf03-0fde4a0c6625": "/Geometry 1/Geometry:GeometryDataObject",
+"a5cdf85d-a929-417f-be9c-f4311d4cb8d6": "/Mesh 1/FluentTGridMesh:TGridDataProvider",
+"5f1eac87-0bfc-4d89-a3a0-1b5b388f6053": "/Solution 1/FluentSolutionProperties:SolutionData",
+"44e4ab33-195f-4dd7-b068-ee91f8fd9952": "/Setup 1/SetupData:SetupData",
+"3d059dcc-c963-4d76-9d98-e9f0333c11dd": "/Solution 1/FluentSolution:SolutionDataProvider",
+"54889a46-80e4-464d-9fde-b24bb3b01d0e": "/Results 1/SolutionDataLink:SolutionDataProvider",
+"9ef13e67-3fa1-4b16-a227-8ecbdb17fe65": "/Results 1/CFDResults:Results 1 Source",
+"d06ca71c-a1ef-40e2-8eb2-ee81d97a6dcd": "/Geometry 2/Geometry:GeometryDataObject",
+"0164d136-7eae-4fcf-b515-cddf3341e38f": "/Mesh 2/FluentTGridMesh:TGridDataProvider",
+"82609531-4d5c-40bc-adfb-8db1d6a7bec4": "/Solution 2/FluentSolutionProperties:SolutionData",
+"4e4fc8ee-722b-4f60-ae72-79ad14263034": "/Setup 2/SetupData:SetupData",
+"bbcbd244-f36b-4f75-983c-bf52290de582": "/Solution 2/FluentSolution:SolutionDataProvider",
+"1455df03-49b1-4f9a-aa18-d2ca4c31b16d": "/Results 2/SolutionDataLink:SolutionDataProvider",
+"597ae633-1438-4d9e-9d97-81b4bc57e24e": "/Results 2/CFDResults:Results 2 Source",
+"6624c2b0-5ad6-4ede-9d44-cae7206b1de7": "/Geometry 3/Geometry:GeometryDataObject",
+"e6bb2a7a-38ef-4ba7-a5c1-761d33bb348b": "/Mesh 3/FluentTGridMesh:TGridDataProvider",
+"4fbdf45a-528d-49a7-95f6-8e5eb7e0c6f6": "/Solution 3/FluentSolutionProperties:SolutionData",
+"d681efe1-43d6-45e5-b33b-dae0e4825318": "/Setup 3/SetupData:SetupData",
+"e6bbf645-21d5-4390-999a-cd50a73c89ec": "/Solution 3/FluentSolution:SolutionDataProvider",
+"e78c8e2f-fa88-4a3a-8a57-021ac4ee39ef": "/Results 3/SolutionDataLink:SolutionDataProvider",
+"835bf55c-e138-46d9-a680-83fd0c2ec8f2": "/Results 3/CFDResults:Results 3 Source",
+"b4649934-4409-46c1-b2f3-9a818399c25d": "/Geometry 4/Geometry:GeometryDataObject",
+"e51bab7a-7967-4aa1-9646-39483e6e3cdc": "/Mesh 4/FluentTGridMesh:TGridDataProvider",
+"90ef397c-165c-4c59-8489-1c40f26cd79c": "/Solution 4/FluentSolutionProperties:SolutionData",
+"33bdcde5-85b7-422f-8066-aae78607590d": "/Setup 4/SetupData:SetupData",
+"5d375fd8-c1fb-4893-a44a-4aabcb54ce2e": "/Solution 4/FluentSolution:SolutionDataProvider",
+"d6186126-f7f0-4216-9ac7-2fb7a93722a7": "/Results 4/SolutionDataLink:SolutionDataProvider",
+"06aaeea9-1245-4467-b359-8e3baa6ce150": "/Results 4/CFDResults:Results 4 Source",
+"a980ed3e-a181-4ef7-bbab-c9335e7be5aa": "/Geometry 5/Geometry:GeometryDataObject",
+"beb3fce1-5c52-41ed-9961-3af5780e9857": "/Mesh 5/FluentTGridMesh:TGridDataProvider",
+"e46b657a-f076-4611-a25c-8030267be296": "/Solution 5/FluentSolutionProperties:SolutionData",
+"3c0bf451-e8a7-4760-9b31-a715b2c7c5d4": "/Setup 5/SetupData:SetupData",
+"3d1dc9b3-614e-4ddb-9013-a0986ac103aa": "/Solution 5/FluentSolution:SolutionDataProvider",
+"b11cedcd-eb73-494b-8240-871df75c742a": "/Results 5/SolutionDataLink:SolutionDataProvider",
+"128019bb-436b-4b68-b2fc-08ca34cbedde": "/Results 5/CFDResults:Results 5 Source",
+"712aed03-d328-4ded-9d9d-d9c50ce7e21e": "/Geometry 6/Geometry:GeometryDataObject",
+"6909ceb2-b6c0-4c3f-806a-9dda3e57f626": "/Mesh 6/FluentTGridMesh:TGridDataProvider",
+"1fcf1704-ece7-45cd-b7dd-8505b4ef76e5": "/Solution 6/FluentSolutionProperties:SolutionData",
+"8c83e393-4edd-4f4c-9aed-6b8df25e52a8": "/Setup 6/SetupData:SetupData",
+"dbb86280-9ad3-4034-9842-10afa4342f2c": "/Solution 6/FluentSolution:SolutionDataProvider",
+"ca3e7073-53ab-44c7-9772-7b1a13cc50cb": "/Results 6/SolutionDataLink:SolutionDataProvider",
+"dc539ad8-7a99-4874-83f2-9102a2698a23": "/Results 6/CFDResults:Results 6 Source",
+"539edb66-6104-409c-9040-42a2f64817bc": "/Geometry 7/Geometry:GeometryDataObject",
+"f1542ca1-ad6d-4b4d-af16-4f173584d137": "/Mesh 7/FluentTGridMesh:TGridDataProvider",
+"06a345ba-4aa8-491e-bd77-b17322a61c20": "/Solution 7/FluentSolutionProperties:SolutionData",
+"16e8bbb7-dd9d-4059-9f5d-57ea7a9db2a6": "/Setup 7/SetupData:SetupData",
+"533dfa76-f1dc-4a9d-aa54-e1a8aa0b76d0": "/Solution 7/FluentSolution:SolutionDataProvider",
+"2356f05f-524d-43ad-add4-7ec63dd46ca8": "/Results 7/SolutionDataLink:SolutionDataProvider",
+"135d4c5b-0025-4377-82f9-f39f07dbd686": "/Results 7/CFDResults:Results 7 Source",
+"fd494750-c826-4daf-a5b7-2fb3db96fa95": "/Geometry 8/Geometry:GeometryDataObject",
+"629448c8-f07c-414a-84d8-767e2969ac9f": "/Mesh 8/FluentTGridMesh:TGridDataProvider",
+"aa6e7e39-50c4-4638-9893-4fb4cd7e395b": "/Solution 8/FluentSolutionProperties:SolutionData",
+"8b336d54-5133-4359-80cf-67bc27e10d74": "/Setup 8/SetupData:SetupData",
+"f0267ff3-9f39-4579-a33d-8a03b0fc1f4c": "/Solution 8/FluentSolution:SolutionDataProvider",
+"33598e62-d4f5-45ec-8ca4-729b139da653": "/Results 8/SolutionDataLink:SolutionDataProvider",
+"484c6478-f8ec-4d83-a833-651e4d6097a3": "/Results 8/CFDResults:Results 8 Source",
+"b5358663-76f1-4f08-b982-ef63128d1b5a": "/Geometry 9/Geometry:GeometryDataObject",
+"6e5ab546-fc52-4b07-8a4f-5fa5dcd175ac": "/Mesh 9/FluentTGridMesh:TGridDataProvider",
+"75dc5171-56a0-4af3-977b-9edd1790b47b": "/Solution 9/FluentSolutionProperties:SolutionData",
+"af52b449-273f-4a20-93e3-8682aea65203": "/Setup 9/SetupData:SetupData",
+"1c4ee06b-3810-4e2c-af76-f34ec453cb27": "/Solution 9/FluentSolution:SolutionDataProvider",
+"92b66566-f99a-4a8a-a37b-8acdcfb677da": "/Results 9/SolutionDataLink:SolutionDataProvider",
+"010fe72e-ac09-4e71-8851-f1a7cf0f9421": "/Results 9/CFDResults:Results 9 Source"
+}</ReferenceList>
+        </DesignPointReferenceList>
+      </DesignPointReferenceListCollection>
+    </ReferenceCache>
+  </Project>
+  <Addins>
+    <addin-list valType="String">[Ansys.ParameterManager.ParameterManagerAddin, Ansys.ProjectSchematic.ProjectSchematicAddin, Ansys.ProjectReporting.Addin, Ansys.Graphics.GraphicsAddin, Ansys.Units.Commands.Addin, Ansys.HPS.Addin, Ansys.PyAddin.Core.Addin, Ansys.ACT.WorkBench.Addin]</addin-list>
+    <Addin Name="Ansys.ParameterManager.ParameterManagerAddin" Version="7.3" />
+    <Addin Name="Ansys.ProjectSchematic.ProjectSchematicAddin" Version="14.0" />
+    <Addin Name="Ansys.ProjectReporting.Addin" Version="6.0" />
+    <Addin Name="Ansys.Graphics.GraphicsAddin" Version="1.1" />
+    <Addin Name="Ansys.Units.Commands.Addin" Version="7.1" />
+    <Addin Name="Ansys.HPS.Addin" Version="25.1.2.0">
+      <is-optional-on-resume valType="Boolean">true</is-optional-on-resume>
+    </Addin>
+    <Addin Name="Ansys.PyAddin.Core.Addin" Version="25.1.0.0" />
+    <Addin Name="Ansys.ACT.WorkBench.Addin" Version="4.2">
+      <ExtensionsLoaded valType="StringArray">
+        <ArrayEntry Index="0">1;LSDYNA;5f463412-bd3e-484b-87e7-cbc0a665e474;LSDYNA;wbex;2025;2</ArrayEntry>
+        <ArrayEntry Index="1">1;ANSYSMotion;20180725-3f81-49eb-9f31-41364844c769;ANSYSMotion;wbex;2025;2</ArrayEntry>
+      </ExtensionsLoaded>
+    </Addin>
+  </Addins>
+  <Containers>
+    <container-map valType="String">{"FileContainer": Project:FileContainer, "Messages": Project:Messages, "Parameters": Ansys.ParameterManager.ParameterManagerAddin:parameters, "Schematic": Ansys.ProjectSchematic.ProjectSchematicAddin:Default, "ReportDataContainer": Ansys.ProjectReporting.Addin:ReportDataContainer, "Graphics": Ansys.Graphics.GraphicsAddin:graphics, "Units": Ansys.Units.Commands.Addin:Units, "HpsContainer": Ansys.HPS.Addin:HpsContainer, "PyAddinManager": Ansys.PyAddin.Core.Addin:ManagerContainer}</container-map>
+    <static-container-ids valType="String">{"FileContainer": FileManager, "Parameters": Parameters, "Schematic": Schematic, "ReportDataContainer": ReportDataContainer, "Graphics": Graphics, "Units": Units, "HpsContainer": HpsContainer, "PyAddinManager": PyAddinManager}</static-container-ids>
+    <Container Name="FileContainer" Version="1.0">
+      <container-type valType="String">Project:FileContainer</container-type>
+      <static-id valType="String">FileManager</static-id>
+      <storage-scheme-id valType="String">version-1-format</storage-scheme-id>
+      <deleted-sources valType="String">[]</deleted-sources>
+      <last-updated valType="Int64">0</last-updated>
+      <last-modified-by-usage valType="String">{"Extrinsic": 4731, "Input": 1500, "Output": 1500}</last-modified-by-usage>
+      <outputs-generated-by-type valType="String">{}</outputs-generated-by-type>
+      <contains-significant-data valType="Boolean">false</contains-significant-data>
+      <Object Name="/FileContainer/FileReference:F1" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F1</object-name>
+        <member-data valType="String">{"DisplayText": "a2-Assembly.step", "FileType": $$b18247f3-7fec-44de-b4a9-f1cb3ea17704, "DependentFiles": [], "ContainerAssociations": ["Geometry"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"C:\Users\aksha\OneDrive\Documents\turb\cad\A\A2\a2-Assembly.step", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F2" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F2</object-name>
+        <member-data valType="String">{"DisplayText": "a3-Assembly.step", "FileType": $$b18247f3-7fec-44de-b4a9-f1cb3ea17704, "DependentFiles": [], "ContainerAssociations": ["Geometry 1"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"C:\Users\aksha\OneDrive\Documents\turb\cad\A\A3\a3-Assembly.step", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F3" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F3</object-name>
+        <member-data valType="String">{"DisplayText": "a4-Assembly.step", "FileType": $$b18247f3-7fec-44de-b4a9-f1cb3ea17704, "DependentFiles": [], "ContainerAssociations": ["Geometry 2"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"C:\Users\aksha\OneDrive\Documents\turb\cad\A\A4\a4-Assembly.step", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F4" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F4</object-name>
+        <member-data valType="String">{"DisplayText": "a5-Assembly.step", "FileType": $$b18247f3-7fec-44de-b4a9-f1cb3ea17704, "DependentFiles": [], "ContainerAssociations": ["Geometry 3"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"C:\Users\aksha\OneDrive\Documents\turb\cad\A\A5\a5-Assembly.step", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F5" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F5</object-name>
+        <member-data valType="String">{"DisplayText": "a6-Assembly.step", "FileType": $$b18247f3-7fec-44de-b4a9-f1cb3ea17704, "DependentFiles": [], "ContainerAssociations": ["Geometry 4"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"C:\Users\aksha\OneDrive\Documents\turb\cad\A\A6\a6-Assembly.step", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F6" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F6</object-name>
+        <member-data valType="String">{"DisplayText": "a7-Assembly.step", "FileType": $$b18247f3-7fec-44de-b4a9-f1cb3ea17704, "DependentFiles": [], "ContainerAssociations": ["Geometry 5"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"C:\Users\aksha\OneDrive\Documents\turb\cad\A\A7\a7-Assembly.step", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F7" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F7</object-name>
+        <member-data valType="String">{"DisplayText": "a8-Assembly.step", "FileType": $$b18247f3-7fec-44de-b4a9-f1cb3ea17704, "DependentFiles": [], "ContainerAssociations": ["Geometry 6"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"C:\Users\aksha\OneDrive\Documents\turb\cad\A\A8\a8-Assembly.step", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F8" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F8</object-name>
+        <member-data valType="String">{"DisplayText": "a9-Assembly.step", "FileType": $$b18247f3-7fec-44de-b4a9-f1cb3ea17704, "DependentFiles": [], "ContainerAssociations": ["Geometry 7"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"C:\Users\aksha\OneDrive\Documents\turb\cad\A\A9\a9-Assembly.step", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F9" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F9</object-name>
+        <member-data valType="String">{"DisplayText": "a10-Assembly.step", "FileType": $$b18247f3-7fec-44de-b4a9-f1cb3ea17704, "DependentFiles": [], "ContainerAssociations": ["Geometry 8"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"C:\Users\aksha\OneDrive\Documents\turb\cad\A\A10\a10-Assembly.step", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F10" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F10</object-name>
+        <member-data valType="String">{"DisplayText": "A.wbpj", "FileType": $$1550df30-114a-43fa-8a80-2245fcf645e5, "DependentFiles": [], "ContainerAssociations": [], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": "$(ProjectName).wbpj", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F11" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F11</object-name>
+        <member-data valType="String">{"DisplayText": "act.dat", "FileType": $$0a78283f-511a-40cc-acfa-b16718241365, "DependentFiles": [], "ContainerAssociations": [], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\act.dat", "ReferenceCount": 14}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F12" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F12</object-name>
+        <member-data valType="String">{"DisplayText": "FFF.scdocx", "FileType": $$b18247f3-7fec-44de-b4a9-f1cb3ea17704, "DependentFiles": [], "ContainerAssociations": ["Geometry", "Mesh"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF\DM\FFF.scdocx", "ReferenceCount": 3}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F13" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F13</object-name>
+        <member-data valType="String">{"DisplayText": "FFF-1.scdocx", "FileType": $$b18247f3-7fec-44de-b4a9-f1cb3ea17704, "DependentFiles": [], "ContainerAssociations": ["Geometry 1", "Mesh 1"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-1\DM\FFF-1.scdocx", "ReferenceCount": 3}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F14" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F14</object-name>
+        <member-data valType="String">{"DisplayText": "FFF-2.scdocx", "FileType": $$b18247f3-7fec-44de-b4a9-f1cb3ea17704, "DependentFiles": [], "ContainerAssociations": ["Geometry 2", "Mesh 2"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-2\DM\FFF-2.scdocx", "ReferenceCount": 3}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F15" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F15</object-name>
+        <member-data valType="String">{"DisplayText": "FFF-3.scdocx", "FileType": $$b18247f3-7fec-44de-b4a9-f1cb3ea17704, "DependentFiles": [], "ContainerAssociations": ["Geometry 3", "Mesh 3"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-3\DM\FFF-3.scdocx", "ReferenceCount": 3}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F16" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F16</object-name>
+        <member-data valType="String">{"DisplayText": "FFF-4.scdocx", "FileType": $$b18247f3-7fec-44de-b4a9-f1cb3ea17704, "DependentFiles": [], "ContainerAssociations": ["Geometry 4", "Mesh 4"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-4\DM\FFF-4.scdocx", "ReferenceCount": 3}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F17" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F17</object-name>
+        <member-data valType="String">{"DisplayText": "FFF-5.scdocx", "FileType": $$b18247f3-7fec-44de-b4a9-f1cb3ea17704, "DependentFiles": [], "ContainerAssociations": ["Geometry 5", "Mesh 5"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-5\DM\FFF-5.scdocx", "ReferenceCount": 3}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F18" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F18</object-name>
+        <member-data valType="String">{"DisplayText": "FFF-6.scdocx", "FileType": $$b18247f3-7fec-44de-b4a9-f1cb3ea17704, "DependentFiles": [], "ContainerAssociations": ["Geometry 6", "Mesh 6"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-6\DM\FFF-6.scdocx", "ReferenceCount": 3}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F19" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F19</object-name>
+        <member-data valType="String">{"DisplayText": "FFF-7.scdocx", "FileType": $$b18247f3-7fec-44de-b4a9-f1cb3ea17704, "DependentFiles": [], "ContainerAssociations": ["Geometry 7", "Mesh 7"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-7\DM\FFF-7.scdocx", "ReferenceCount": 3}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F20" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F20</object-name>
+        <member-data valType="String">{"DisplayText": "FFF-8.scdocx", "FileType": $$b18247f3-7fec-44de-b4a9-f1cb3ea17704, "DependentFiles": [], "ContainerAssociations": ["Geometry 8", "Mesh 8"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-8\DM\FFF-8.scdocx", "ReferenceCount": 3}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F21" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F21</object-name>
+        <member-data valType="String">{"DisplayText": "FFF.msh.h5", "FileType": $$ed47e44d-dd4d-4db0-b080-08de060ff886, "DependentFiles": [], "ContainerAssociations": ["Mesh", "Setup"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF\Fluent\FFF.msh.h5", "ReferenceCount": 2}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F22" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F22</object-name>
+        <member-data valType="String">{"DisplayText": "FFF.set", "FileType": $$5928b2f3-a6e1-4aff-a75e-8fa0c0374eb8, "DependentFiles": [], "ContainerAssociations": ["Setup"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF\Fluent\FFF.set", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F23" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F23</object-name>
+        <member-data valType="String">{"DisplayText": "FFF-Setup-Output.cas.h5", "FileType": $$12065538-30b4-40df-be88-87dfc9c6acac, "DependentFiles": [], "ContainerAssociations": ["Setup"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF\Fluent\FFF-Setup-Output.cas.h5", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F24" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F24</object-name>
+        <member-data valType="String">{"DisplayText": "drag_force_z-rfile.out", "FileType": $$fc9b60d4-9f50-4899-88f4-7c47b6b4972b, "DependentFiles": [], "ContainerAssociations": ["Setup"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF\Fluent\drag_force_z-rfile.out", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F25" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F25</object-name>
+        <member-data valType="String">{"DisplayText": "FFF.ip", "FileType": $$ad222571-0bda-46a2-a54d-4868e9aaec49, "DependentFiles": [], "ContainerAssociations": ["Solution"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF\Fluent\FFF.ip", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F26" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F26</object-name>
+        <member-data valType="String">{"DisplayText": "SolutionMonitor.gz", "FileType": $$d1bdbb54-20ca-4d61-8279-cd1899f8668e, "DependentFiles": [], "ContainerAssociations": ["Solution"], "SkipForDesignPointDuplication": False, "IsDeletable": False, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF\Fluent\SolutionMonitor.gz", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F27" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F27</object-name>
+        <member-data valType="String">{"DisplayText": "FFF-1.cas.h5", "FileType": $$12065538-30b4-40df-be88-87dfc9c6acac, "DependentFiles": [$$3e422fee-b3f0-4b1f-910b-5a69c8b6def9], "ContainerAssociations": ["Solution"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF\Fluent\FFF-1.cas.h5", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F28" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F28</object-name>
+        <member-data valType="String">{"DisplayText": "FFF-1-00091.dat.h5", "FileType": $$6a2a88a4-ec10-431a-a636-6e02fb742792, "DependentFiles": [], "ContainerAssociations": ["Solution"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF\Fluent\FFF-1-00091.dat.h5", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F29" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F29</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 1.msh.h5", "FileType": $$ed47e44d-dd4d-4db0-b080-08de060ff886, "DependentFiles": [], "ContainerAssociations": ["Mesh 1", "Setup 1"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-1\Fluent\FFF 1.msh.h5", "ReferenceCount": 2}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F30" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F30</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 1.set", "FileType": $$5928b2f3-a6e1-4aff-a75e-8fa0c0374eb8, "DependentFiles": [], "ContainerAssociations": ["Setup 1"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-1\Fluent\FFF 1.set", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F31" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F31</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 1-Setup-Output.cas.h5", "FileType": $$12065538-30b4-40df-be88-87dfc9c6acac, "DependentFiles": [], "ContainerAssociations": ["Setup 1"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-1\Fluent\FFF 1-Setup-Output.cas.h5", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F32" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F32</object-name>
+        <member-data valType="String">{"DisplayText": "drag_force_z-rfile.out", "FileType": $$fc9b60d4-9f50-4899-88f4-7c47b6b4972b, "DependentFiles": [], "ContainerAssociations": ["Setup 1"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-1\Fluent\drag_force_z-rfile.out", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F33" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F33</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 1.ip", "FileType": $$ad222571-0bda-46a2-a54d-4868e9aaec49, "DependentFiles": [], "ContainerAssociations": ["Solution 1"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-1\Fluent\FFF 1.ip", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F34" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F34</object-name>
+        <member-data valType="String">{"DisplayText": "SolutionMonitor.gz", "FileType": $$d1bdbb54-20ca-4d61-8279-cd1899f8668e, "DependentFiles": [], "ContainerAssociations": ["Solution 1"], "SkipForDesignPointDuplication": False, "IsDeletable": False, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-1\Fluent\SolutionMonitor.gz", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F35" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F35</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 1-1.cas.h5", "FileType": $$12065538-30b4-40df-be88-87dfc9c6acac, "DependentFiles": [$$68477867-d1e3-4254-b324-d229bd4644de], "ContainerAssociations": ["Solution 1"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-1\Fluent\FFF 1-1.cas.h5", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F36" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F36</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 1-1-00084.dat.h5", "FileType": $$6a2a88a4-ec10-431a-a636-6e02fb742792, "DependentFiles": [], "ContainerAssociations": ["Solution 1"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-1\Fluent\FFF 1-1-00084.dat.h5", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F37" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F37</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 2.msh.h5", "FileType": $$ed47e44d-dd4d-4db0-b080-08de060ff886, "DependentFiles": [], "ContainerAssociations": ["Mesh 2", "Setup 2"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-2\Fluent\FFF 2.msh.h5", "ReferenceCount": 2}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F38" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F38</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 2.set", "FileType": $$5928b2f3-a6e1-4aff-a75e-8fa0c0374eb8, "DependentFiles": [], "ContainerAssociations": ["Setup 2"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-2\Fluent\FFF 2.set", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F39" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F39</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 2-Setup-Output.cas.h5", "FileType": $$12065538-30b4-40df-be88-87dfc9c6acac, "DependentFiles": [], "ContainerAssociations": ["Setup 2"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-2\Fluent\FFF 2-Setup-Output.cas.h5", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F43" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F43</object-name>
+        <member-data valType="String">{"DisplayText": "SolutionMonitor.gz", "FileType": $$d1bdbb54-20ca-4d61-8279-cd1899f8668e, "DependentFiles": [], "ContainerAssociations": ["Solution 2"], "SkipForDesignPointDuplication": False, "IsDeletable": False, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-2\Fluent\SolutionMonitor.gz", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F41" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F41</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 2.ip", "FileType": $$ad222571-0bda-46a2-a54d-4868e9aaec49, "DependentFiles": [], "ContainerAssociations": ["Solution 2"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-2\Fluent\FFF 2.ip", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F42" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F42</object-name>
+        <member-data valType="String">{"DisplayText": "drag_force_z-rfile.out", "FileType": $$fc9b60d4-9f50-4899-88f4-7c47b6b4972b, "DependentFiles": [], "ContainerAssociations": ["Setup 2"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-2\Fluent\drag_force_z-rfile.out", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F44" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F44</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 2-2.cas.h5", "FileType": $$12065538-30b4-40df-be88-87dfc9c6acac, "DependentFiles": [$$386e878f-da18-4531-8c97-bfd1d340ece7], "ContainerAssociations": ["Solution 2"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-2\Fluent\FFF 2-2.cas.h5", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F45" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F45</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 2-2-00100.dat.h5", "FileType": $$6a2a88a4-ec10-431a-a636-6e02fb742792, "DependentFiles": [], "ContainerAssociations": ["Solution 2"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-2\Fluent\FFF 2-2-00100.dat.h5", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F46" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F46</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 3.msh.h5", "FileType": $$ed47e44d-dd4d-4db0-b080-08de060ff886, "DependentFiles": [], "ContainerAssociations": ["Mesh 3", "Setup 3"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-3\Fluent\FFF 3.msh.h5", "ReferenceCount": 2}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F47" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F47</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 3.set", "FileType": $$5928b2f3-a6e1-4aff-a75e-8fa0c0374eb8, "DependentFiles": [], "ContainerAssociations": ["Setup 3"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-3\Fluent\FFF 3.set", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F48" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F48</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 3-Setup-Output.cas.h5", "FileType": $$12065538-30b4-40df-be88-87dfc9c6acac, "DependentFiles": [], "ContainerAssociations": ["Setup 3"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-3\Fluent\FFF 3-Setup-Output.cas.h5", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F49" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F49</object-name>
+        <member-data valType="String">{"DisplayText": "drag_force_z-rfile.out", "FileType": $$fc9b60d4-9f50-4899-88f4-7c47b6b4972b, "DependentFiles": [], "ContainerAssociations": ["Setup 3"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-3\Fluent\drag_force_z-rfile.out", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F50" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F50</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 3.ip", "FileType": $$ad222571-0bda-46a2-a54d-4868e9aaec49, "DependentFiles": [], "ContainerAssociations": ["Solution 3"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-3\Fluent\FFF 3.ip", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F51" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F51</object-name>
+        <member-data valType="String">{"DisplayText": "SolutionMonitor.gz", "FileType": $$d1bdbb54-20ca-4d61-8279-cd1899f8668e, "DependentFiles": [], "ContainerAssociations": ["Solution 3"], "SkipForDesignPointDuplication": False, "IsDeletable": False, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-3\Fluent\SolutionMonitor.gz", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F52" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F52</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 3-1.cas.h5", "FileType": $$12065538-30b4-40df-be88-87dfc9c6acac, "DependentFiles": [$$39486c49-e292-49e3-8760-7b49c2c668d8], "ContainerAssociations": ["Solution 3"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-3\Fluent\FFF 3-1.cas.h5", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F53" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F53</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 3-1-00097.dat.h5", "FileType": $$6a2a88a4-ec10-431a-a636-6e02fb742792, "DependentFiles": [], "ContainerAssociations": ["Solution 3"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-3\Fluent\FFF 3-1-00097.dat.h5", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F54" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F54</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 4.msh.h5", "FileType": $$ed47e44d-dd4d-4db0-b080-08de060ff886, "DependentFiles": [], "ContainerAssociations": ["Mesh 4", "Setup 4"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-4\Fluent\FFF 4.msh.h5", "ReferenceCount": 2}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F55" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F55</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 4.set", "FileType": $$5928b2f3-a6e1-4aff-a75e-8fa0c0374eb8, "DependentFiles": [], "ContainerAssociations": ["Setup 4"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-4\Fluent\FFF 4.set", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F56" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F56</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 4-Setup-Output.cas.h5", "FileType": $$12065538-30b4-40df-be88-87dfc9c6acac, "DependentFiles": [], "ContainerAssociations": ["Setup 4"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-4\Fluent\FFF 4-Setup-Output.cas.h5", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F57" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F57</object-name>
+        <member-data valType="String">{"DisplayText": "drag_force_z-rfile.out", "FileType": $$fc9b60d4-9f50-4899-88f4-7c47b6b4972b, "DependentFiles": [], "ContainerAssociations": ["Setup 4"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-4\Fluent\drag_force_z-rfile.out", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F58" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F58</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 4.ip", "FileType": $$ad222571-0bda-46a2-a54d-4868e9aaec49, "DependentFiles": [], "ContainerAssociations": ["Solution 4"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-4\Fluent\FFF 4.ip", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F59" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F59</object-name>
+        <member-data valType="String">{"DisplayText": "SolutionMonitor.gz", "FileType": $$d1bdbb54-20ca-4d61-8279-cd1899f8668e, "DependentFiles": [], "ContainerAssociations": ["Solution 4"], "SkipForDesignPointDuplication": False, "IsDeletable": False, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-4\Fluent\SolutionMonitor.gz", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F60" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F60</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 4-1.cas.h5", "FileType": $$12065538-30b4-40df-be88-87dfc9c6acac, "DependentFiles": [$$1b479da1-af40-4657-aaa6-d790ffdaf52b], "ContainerAssociations": ["Solution 4"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-4\Fluent\FFF 4-1.cas.h5", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F61" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F61</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 4-1-00079.dat.h5", "FileType": $$6a2a88a4-ec10-431a-a636-6e02fb742792, "DependentFiles": [], "ContainerAssociations": ["Solution 4"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-4\Fluent\FFF 4-1-00079.dat.h5", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F62" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F62</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 5.msh.h5", "FileType": $$ed47e44d-dd4d-4db0-b080-08de060ff886, "DependentFiles": [], "ContainerAssociations": ["Mesh 5", "Setup 5"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-5\Fluent\FFF 5.msh.h5", "ReferenceCount": 2}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F63" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F63</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 5.set", "FileType": $$5928b2f3-a6e1-4aff-a75e-8fa0c0374eb8, "DependentFiles": [], "ContainerAssociations": ["Setup 5"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-5\Fluent\FFF 5.set", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F64" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F64</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 5-Setup-Output.cas.h5", "FileType": $$12065538-30b4-40df-be88-87dfc9c6acac, "DependentFiles": [], "ContainerAssociations": ["Setup 5"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-5\Fluent\FFF 5-Setup-Output.cas.h5", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F65" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F65</object-name>
+        <member-data valType="String">{"DisplayText": "drag_force_z-rfile.out", "FileType": $$fc9b60d4-9f50-4899-88f4-7c47b6b4972b, "DependentFiles": [], "ContainerAssociations": ["Setup 5"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-5\Fluent\drag_force_z-rfile.out", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F66" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F66</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 5.ip", "FileType": $$ad222571-0bda-46a2-a54d-4868e9aaec49, "DependentFiles": [], "ContainerAssociations": ["Solution 5"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-5\Fluent\FFF 5.ip", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F67" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F67</object-name>
+        <member-data valType="String">{"DisplayText": "SolutionMonitor.gz", "FileType": $$d1bdbb54-20ca-4d61-8279-cd1899f8668e, "DependentFiles": [], "ContainerAssociations": ["Solution 5"], "SkipForDesignPointDuplication": False, "IsDeletable": False, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-5\Fluent\SolutionMonitor.gz", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F68" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F68</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 5-1.cas.h5", "FileType": $$12065538-30b4-40df-be88-87dfc9c6acac, "DependentFiles": [$$3f8e99ff-6732-4b72-8352-e569c2c55ba9], "ContainerAssociations": ["Solution 5"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-5\Fluent\FFF 5-1.cas.h5", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F69" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F69</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 5-1-00100.dat.h5", "FileType": $$6a2a88a4-ec10-431a-a636-6e02fb742792, "DependentFiles": [], "ContainerAssociations": ["Solution 5"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-5\Fluent\FFF 5-1-00100.dat.h5", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F70" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F70</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 6.msh.h5", "FileType": $$ed47e44d-dd4d-4db0-b080-08de060ff886, "DependentFiles": [], "ContainerAssociations": ["Mesh 6", "Setup 6"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-6\Fluent\FFF 6.msh.h5", "ReferenceCount": 2}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F71" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F71</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 6.set", "FileType": $$5928b2f3-a6e1-4aff-a75e-8fa0c0374eb8, "DependentFiles": [], "ContainerAssociations": ["Setup 6"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-6\Fluent\FFF 6.set", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F72" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F72</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 6-Setup-Output.cas.h5", "FileType": $$12065538-30b4-40df-be88-87dfc9c6acac, "DependentFiles": [], "ContainerAssociations": ["Setup 6"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-6\Fluent\FFF 6-Setup-Output.cas.h5", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F73" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F73</object-name>
+        <member-data valType="String">{"DisplayText": "drag_force_z-rfile.out", "FileType": $$fc9b60d4-9f50-4899-88f4-7c47b6b4972b, "DependentFiles": [], "ContainerAssociations": ["Setup 6"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-6\Fluent\drag_force_z-rfile.out", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F74" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F74</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 6.ip", "FileType": $$ad222571-0bda-46a2-a54d-4868e9aaec49, "DependentFiles": [], "ContainerAssociations": ["Solution 6"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-6\Fluent\FFF 6.ip", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F75" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F75</object-name>
+        <member-data valType="String">{"DisplayText": "SolutionMonitor.gz", "FileType": $$d1bdbb54-20ca-4d61-8279-cd1899f8668e, "DependentFiles": [], "ContainerAssociations": ["Solution 6"], "SkipForDesignPointDuplication": False, "IsDeletable": False, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-6\Fluent\SolutionMonitor.gz", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F76" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F76</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 6-1.cas.h5", "FileType": $$12065538-30b4-40df-be88-87dfc9c6acac, "DependentFiles": [], "ContainerAssociations": ["Solution 6"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-6\Fluent\FFF 6-1.cas.h5", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F77" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F77</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 7.msh.h5", "FileType": $$ed47e44d-dd4d-4db0-b080-08de060ff886, "DependentFiles": [], "ContainerAssociations": ["Mesh 7", "Setup 7"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-7\Fluent\FFF 7.msh.h5", "ReferenceCount": 2}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F78" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F78</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 7.set", "FileType": $$5928b2f3-a6e1-4aff-a75e-8fa0c0374eb8, "DependentFiles": [], "ContainerAssociations": ["Setup 7"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-7\Fluent\FFF 7.set", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F79" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F79</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 7-Setup-Output.cas.h5", "FileType": $$12065538-30b4-40df-be88-87dfc9c6acac, "DependentFiles": [], "ContainerAssociations": ["Setup 7"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-7\Fluent\FFF 7-Setup-Output.cas.h5", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F80" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F80</object-name>
+        <member-data valType="String">{"DisplayText": "drag_force_z-rfile.out", "FileType": $$fc9b60d4-9f50-4899-88f4-7c47b6b4972b, "DependentFiles": [], "ContainerAssociations": ["Setup 7"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-7\Fluent\drag_force_z-rfile.out", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F81" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F81</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 7.ip", "FileType": $$ad222571-0bda-46a2-a54d-4868e9aaec49, "DependentFiles": [], "ContainerAssociations": ["Solution 7"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-7\Fluent\FFF 7.ip", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F82" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F82</object-name>
+        <member-data valType="String">{"DisplayText": "SolutionMonitor.gz", "FileType": $$d1bdbb54-20ca-4d61-8279-cd1899f8668e, "DependentFiles": [], "ContainerAssociations": ["Solution 7"], "SkipForDesignPointDuplication": False, "IsDeletable": False, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-7\Fluent\SolutionMonitor.gz", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F83" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F83</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 7-1.cas.h5", "FileType": $$12065538-30b4-40df-be88-87dfc9c6acac, "DependentFiles": [$$bbde1464-48e2-461b-ba66-752c82bc6d41], "ContainerAssociations": ["Solution 7"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-7\Fluent\FFF 7-1.cas.h5", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F84" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F84</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 7-1-00082.dat.h5", "FileType": $$6a2a88a4-ec10-431a-a636-6e02fb742792, "DependentFiles": [], "ContainerAssociations": ["Solution 7"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-7\Fluent\FFF 7-1-00082.dat.h5", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F85" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F85</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 8.msh.h5", "FileType": $$ed47e44d-dd4d-4db0-b080-08de060ff886, "DependentFiles": [], "ContainerAssociations": ["Mesh 8", "Setup 8"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-8\Fluent\FFF 8.msh.h5", "ReferenceCount": 2}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F86" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F86</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 8.set", "FileType": $$5928b2f3-a6e1-4aff-a75e-8fa0c0374eb8, "DependentFiles": [], "ContainerAssociations": ["Setup 8"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-8\Fluent\FFF 8.set", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F87" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F87</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 8-Setup-Output.cas.h5", "FileType": $$12065538-30b4-40df-be88-87dfc9c6acac, "DependentFiles": [], "ContainerAssociations": ["Setup 8"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-8\Fluent\FFF 8-Setup-Output.cas.h5", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F88" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F88</object-name>
+        <member-data valType="String">{"DisplayText": "drag_force_z-rfile.out", "FileType": $$fc9b60d4-9f50-4899-88f4-7c47b6b4972b, "DependentFiles": [], "ContainerAssociations": ["Setup 8"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-8\Fluent\drag_force_z-rfile.out", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F89" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F89</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 8.ip", "FileType": $$ad222571-0bda-46a2-a54d-4868e9aaec49, "DependentFiles": [], "ContainerAssociations": ["Solution 8"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-8\Fluent\FFF 8.ip", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F90" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F90</object-name>
+        <member-data valType="String">{"DisplayText": "SolutionMonitor.gz", "FileType": $$d1bdbb54-20ca-4d61-8279-cd1899f8668e, "DependentFiles": [], "ContainerAssociations": ["Solution 8"], "SkipForDesignPointDuplication": False, "IsDeletable": False, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-8\Fluent\SolutionMonitor.gz", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F91" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F91</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 8-1.cas.h5", "FileType": $$12065538-30b4-40df-be88-87dfc9c6acac, "DependentFiles": [$$69c60a76-0141-4092-a36f-1ac5ca0873aa], "ContainerAssociations": ["Solution 8"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-8\Fluent\FFF 8-1.cas.h5", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F92" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F92</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 8-1-00079.dat.h5", "FileType": $$6a2a88a4-ec10-431a-a636-6e02fb742792, "DependentFiles": [], "ContainerAssociations": ["Solution 8"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-8\Fluent\FFF 8-1-00079.dat.h5", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F93" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F93</object-name>
+        <member-data valType="String">{"DisplayText": "v1-Assembly.step", "FileType": $$b18247f3-7fec-44de-b4a9-f1cb3ea17704, "DependentFiles": [], "ContainerAssociations": ["Geometry 9"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"C:\Users\aksha\OneDrive\Documents\turb\cad\V\V1\v1-Assembly.step", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F94" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F94</object-name>
+        <member-data valType="String">{"DisplayText": "FFF-9.scdocx", "FileType": $$b18247f3-7fec-44de-b4a9-f1cb3ea17704, "DependentFiles": [], "ContainerAssociations": ["Geometry 9", "Mesh 9"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-9\DM\FFF-9.scdocx", "ReferenceCount": 3}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F95" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F95</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 9.msh.h5", "FileType": $$ed47e44d-dd4d-4db0-b080-08de060ff886, "DependentFiles": [], "ContainerAssociations": ["Mesh 9", "Setup 9"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-9\Fluent\FFF 9.msh.h5", "ReferenceCount": 2}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F96" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F96</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 9.set", "FileType": $$5928b2f3-a6e1-4aff-a75e-8fa0c0374eb8, "DependentFiles": [], "ContainerAssociations": ["Setup 9"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-9\Fluent\FFF 9.set", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F97" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F97</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 9-Setup-Output.cas.h5", "FileType": $$12065538-30b4-40df-be88-87dfc9c6acac, "DependentFiles": [], "ContainerAssociations": ["Setup 9"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-9\Fluent\FFF 9-Setup-Output.cas.h5", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F98" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F98</object-name>
+        <member-data valType="String">{"DisplayText": "drag_force_z-rfile.out", "FileType": $$fc9b60d4-9f50-4899-88f4-7c47b6b4972b, "DependentFiles": [], "ContainerAssociations": ["Setup 9"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-9\Fluent\drag_force_z-rfile.out", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F99" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F99</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 9.ip", "FileType": $$ad222571-0bda-46a2-a54d-4868e9aaec49, "DependentFiles": [], "ContainerAssociations": ["Solution 9"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-9\Fluent\FFF 9.ip", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F100" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F100</object-name>
+        <member-data valType="String">{"DisplayText": "SolutionMonitor.gz", "FileType": $$d1bdbb54-20ca-4d61-8279-cd1899f8668e, "DependentFiles": [], "ContainerAssociations": ["Solution 9"], "SkipForDesignPointDuplication": False, "IsDeletable": False, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-9\Fluent\SolutionMonitor.gz", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F101" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F101</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 9-1.cas.h5", "FileType": $$12065538-30b4-40df-be88-87dfc9c6acac, "DependentFiles": [$$58d7bc89-6f3a-48cc-ba41-b037860fcbdd], "ContainerAssociations": ["Solution 9"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-9\Fluent\FFF 9-1.cas.h5", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F102" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F102</object-name>
+        <member-data valType="String">{"DisplayText": "FFF 9-1-00091.dat.h5", "FileType": $$6a2a88a4-ec10-431a-a636-6e02fb742792, "DependentFiles": [], "ContainerAssociations": ["Solution 9"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\FFF-9\Fluent\FFF 9-1-00091.dat.h5", "ReferenceCount": 1}</member-data>
+      </Object>
+    </Container>
+    <Container Name="Messages" Version="1.0">
+      <container-type valType="String">Project:Messages</container-type>
+      <storage-scheme-id valType="String">version-1-format</storage-scheme-id>
+      <deleted-sources valType="String">[]</deleted-sources>
+      <last-updated valType="Int64">0</last-updated>
+      <last-modified-by-usage valType="String">{"Extrinsic": 4304, "Input": 1501, "Output": 1501}</last-modified-by-usage>
+      <outputs-generated-by-type valType="String">{}</outputs-generated-by-type>
+      <contains-significant-data valType="Boolean">false</contains-significant-data>
+      <Object Name="/Messages/StoredMessage:Message" Version="1.0">
+        <class-type valType="String">StoredMessage</class-type>
+        <object-name valType="String">Message</object-name>
+        <member-data valType="String">{"DisplayText": "Message", "MessageType": "Error", "MessageCategory": "None", "Summary": """Failed in handling Fluent message.WorkBench Error: Could not register file; Name :FFF 6-1.cas.h5; Type :caseAnsys.Fluent.Cortex.CortexNotAvailableException: Exception of type 'Ansys.Fluent.Cortex.CortexNotAvailableException' was thrown.
+   at Ansys.Fluent.Cortex.CortexCommunicator.SendMessage(String msg, String msgKey, String errorMessage, Boolean waitForReply)
+   at Ansys.Fluent.FluentCommunicator.UpdateSolutionHistoryData(String solution, Int32 currentSolution)
+   at Ansys.Fluent.Data.SolutionData.UpdateSolutionHistory(IFullContext context)
+   at Ansys.Fluent.Data.SolutionData.HandleCaseFileOperation(IFullContext context, String fileName, String operation, Int32 iteration, Single flowTime, Int32 timeStep, Single crankAngle)
+   at Ansys.Fluent.Data.SolutionData.HandleFileOperation(IFullContext context, String fileName, FileType fileType, String operation, Int32 iteration, Single flowTime, Int32 timeStep, Single crankAngle)
+   at Ansys.Fluent.Data.SetupData.HandleFileOperation(Dictionary`2 fileEventInfo, IFullContext context)
+   at Ansys.Fluent.Cortex.CortexCommunicator._handleAppMessage(Object obj)""", "Details": """Error in registering file:Ansys.Fluent.Cortex.CortexNotAvailableException: Exception of type 'Ansys.Fluent.Cortex.CortexNotAvailableException' was thrown.
+   at Ansys.Fluent.Cortex.CortexCommunicator.SendMessage(String msg, String msgKey, String errorMessage, Boolean waitForReply)
+   at Ansys.Fluent.FluentCommunicator.UpdateSolutionHistoryData(String solution, Int32 currentSolution)
+   at Ansys.Fluent.Data.SolutionData.UpdateSolutionHistory(IFullContext context)
+   at Ansys.Fluent.Data.SolutionData.HandleCaseFileOperation(IFullContext context, String fileName, String operation, Int32 iteration, Single flowTime, Int32 timeStep, Single crankAngle)
+   at Ansys.Fluent.Data.SolutionData.HandleFileOperation(IFullContext context, String fileName, FileType fileType, String operation, Int32 iteration, Single flowTime, Int32 timeStep, Single crankAngle)
+   at Ansys.Fluent.Data.SetupData.HandleFileOperation(Dictionary`2 fileEventInfo, IFullContext context)
+   at Ansys.Fluent.Cortex.CortexCommunicator._handleAppMessage(Object obj)""", "Association": "", "DateTimeStamp": 07/05/2026 00:38:50, "Visibility": "Warning", "MessageSourceContainer": None, "MessageSourceEntity": None, "AdditionalMessageData": None, "DesignPoint": None}</member-data>
+      </Object>
+    </Container>
+    <Container Name="Parameters" Version="1.0">
+      <container-type valType="String">Ansys.ParameterManager.ParameterManagerAddin:parameters</container-type>
+      <static-id valType="String">Parameters</static-id>
+      <storage-scheme-id valType="String">version-1-format</storage-scheme-id>
+      <maxUpdateOrder valType="Double">1</maxUpdateOrder>
+      <deleted-sources valType="String">[]</deleted-sources>
+      <last-updated valType="Int64">0</last-updated>
+      <last-modified-by-usage valType="String">{"Extrinsic": 1506, "Input": 1505, "Output": 1504}</last-modified-by-usage>
+      <outputs-generated-by-type valType="String">{}</outputs-generated-by-type>
+      <contains-significant-data valType="Boolean">false</contains-significant-data>
+      <Object Name="/Parameters/DesignPoint:0" Version="1.0">
+        <class-type valType="String">DesignPoint</class-type>
+        <object-name valType="String">0</object-name>
+        <member-data valType="String">{"DisplayText": "DP 0", "JustDuplicated": False, "PartiallyRetainedData": [], "ValidRetainedData": [], "ErrorsOnLastUpdate": {}, "LastUpdateInformation": {}, "Parameters": {}, "ParameterErrors": {}, "CurrentValues": {}, "ParameterStatus": {}, "Note": None, "IsUpToDate": False, "Exported": True, "Retained": True, "CurrentStateExported": False, "IsDataModelValid": True, "HasRetainedData": True, "HasBeenSolved": False, "UpdateOrder": 1}</member-data>
+      </Object>
+      <Object Name="/Parameters/DesignPointReportSetting:Design Points Report Setting" Version="1.0">
+        <class-type valType="String">DesignPointReportSetting</class-type>
+        <object-name valType="String">Design Points Report Setting</object-name>
+        <member-data valType="String">{"DisplayText": "Design Points Report Setting", "DesignPointReportImage": "None"}</member-data>
+      </Object>
+      <ParameterToPropertyMap />
+    </Container>
+    <Container Name="Schematic" Version="1.0">
+      <container-type valType="String">Ansys.ProjectSchematic.ProjectSchematicAddin:Default</container-type>
+      <static-id valType="String">Schematic</static-id>
+      <storage-scheme-id valType="String">version-1-format</storage-scheme-id>
+      <deleted-sources valType="String">[]</deleted-sources>
+      <last-updated valType="Int64">0</last-updated>
+      <last-modified-by-usage valType="String">{"Extrinsic": 4673, "Input": 4582, "Output": 1507}</last-modified-by-usage>
+      <outputs-generated-by-type valType="String">{}</outputs-generated-by-type>
+      <contains-significant-data valType="Boolean">false</contains-significant-data>
+      <Object Name="/Schematic/System:FFF" Version="1.0">
+        <class-type valType="String">System</class-type>
+        <object-name valType="String">FFF</object-name>
+        <member-data valType="String">{"DisplayText": "a2", "Components": [$$8614e4d1-fb9d-40d9-b7ed-44dfe2c9de28, $$778c1d6c-7261-4cce-99db-1782c64b9b99, $$a64c324b-9758-4929-8f02-37fe1741f3ec, $$09e75b5a-7dd0-4ddb-8236-8ca34e576a10, $$e88204f0-7449-4657-a5d9-19f977ab616c], "ComponentGroups": [], "SystemVisible": True, "RequiredComponents": [$$a64c324b-9758-4929-8f02-37fe1741f3ec, $$09e75b5a-7dd0-4ddb-8236-8ca34e576a10], "ExcludedComponentTemplates": [], "Attributes": {"PhysicsTypeDisplayString": "Fluids", "Start from available data": "True", "SolverTypeDisplayString": "FLUENT", "IsCreated": "True", "VOLATILE:SystemName": "FFF"}, "SystemType": "Fluid Flow (Fluent with Fluent Meshing)", "HeaderText": "Fluid Flow (Fluent with Fluent Meshing)", "SystemTypeAbbreviation": "FFF", "UniqueSystemDirectoryName": "FFF", "Physics": ["Fluids"], "AnalysisType": None, "SystemHelpId": "wb2sb_FluidFlowWithFluentMeshing", "AdditionalSystemHelpId": None, "IsParametric": False, "CreatedFromTemplate": $$e7784d2e-83af-4443-bf84-1aa232ad3c48, "Notes": None, "LayoutChildren": [$$103bbd73-115d-4f4c-a563-aa8dd0928c11], "LayoutIndex": 1}</member-data>
+        <properties-setByUserFlag-data valType="String">["DisplayText"]</properties-setByUserFlag-data>
+      </Object>
+      <Object Name="/Schematic/System:FFF 1" Version="1.0">
+        <class-type valType="String">System</class-type>
+        <object-name valType="String">FFF 1</object-name>
+        <member-data valType="String">{"DisplayText": "a3", "Components": [$$041bf285-a959-4a1d-bdb3-bad97357d1e0, $$e90db0f8-e28f-486a-a5af-69c24b776a89, $$bc0971d2-d642-4ea0-9268-64f7325570c2, $$b49af633-a1d2-4da6-8f7c-7b6e40fd2ca0, $$ed1f0a45-8b74-4126-98ea-dcaef31f3d7c], "ComponentGroups": [], "SystemVisible": True, "RequiredComponents": [$$bc0971d2-d642-4ea0-9268-64f7325570c2, $$b49af633-a1d2-4da6-8f7c-7b6e40fd2ca0], "ExcludedComponentTemplates": [], "Attributes": {"PhysicsTypeDisplayString": "Fluids", "Start from available data": "True", "SolverTypeDisplayString": "FLUENT", "IsCreated": "True", "VOLATILE:SystemName": "FFF 1"}, "SystemType": "Fluid Flow (Fluent with Fluent Meshing)", "HeaderText": "Fluid Flow (Fluent with Fluent Meshing)", "SystemTypeAbbreviation": "FFF", "UniqueSystemDirectoryName": "FFF-1", "Physics": ["Fluids"], "AnalysisType": None, "SystemHelpId": "wb2sb_FluidFlowWithFluentMeshing", "AdditionalSystemHelpId": None, "IsParametric": False, "CreatedFromTemplate": $$e7784d2e-83af-4443-bf84-1aa232ad3c48, "Notes": None, "LayoutChildren": [$$619d205c-a8fe-41cd-8e06-779a35863318], "LayoutIndex": 0}</member-data>
+        <properties-setByUserFlag-data valType="String">["DisplayText"]</properties-setByUserFlag-data>
+      </Object>
+      <Object Name="/Schematic/System:FFF 2" Version="1.0">
+        <class-type valType="String">System</class-type>
+        <object-name valType="String">FFF 2</object-name>
+        <member-data valType="String">{"DisplayText": "a4", "Components": [$$58bfdf16-67f2-430f-94b3-01031fbb8c2d, $$9424a04b-538e-4288-b33f-1b2084339a61, $$484cb1c7-3ee6-4d2b-a612-0622430a7c0b, $$52861817-808e-4521-ade6-4823b948db15, $$6ccd0fb4-5644-45a3-ae28-17289fecb1bb], "ComponentGroups": [], "SystemVisible": True, "RequiredComponents": [$$484cb1c7-3ee6-4d2b-a612-0622430a7c0b, $$52861817-808e-4521-ade6-4823b948db15], "ExcludedComponentTemplates": [], "Attributes": {"PhysicsTypeDisplayString": "Fluids", "Start from available data": "True", "SolverTypeDisplayString": "FLUENT", "IsCreated": "True", "VOLATILE:SystemName": "FFF 2"}, "SystemType": "Fluid Flow (Fluent with Fluent Meshing)", "HeaderText": "Fluid Flow (Fluent with Fluent Meshing)", "SystemTypeAbbreviation": "FFF", "UniqueSystemDirectoryName": "FFF-2", "Physics": ["Fluids"], "AnalysisType": None, "SystemHelpId": "wb2sb_FluidFlowWithFluentMeshing", "AdditionalSystemHelpId": None, "IsParametric": False, "CreatedFromTemplate": $$e7784d2e-83af-4443-bf84-1aa232ad3c48, "Notes": None, "LayoutChildren": [$$a0e49351-8012-43e6-8096-dab5546464a4], "LayoutIndex": 0}</member-data>
+        <properties-setByUserFlag-data valType="String">["DisplayText"]</properties-setByUserFlag-data>
+      </Object>
+      <Object Name="/Schematic/System:FFF 3" Version="1.0">
+        <class-type valType="String">System</class-type>
+        <object-name valType="String">FFF 3</object-name>
+        <member-data valType="String">{"DisplayText": "a5", "Components": [$$16f627b4-bd7f-44cb-b227-cd41224a30c6, $$9fa437dd-6121-40f6-9ecd-86ea74997ebb, $$ec40c355-a265-4b9c-b6e6-83ab1060855c, $$0b7af747-3203-4a3d-8505-2e0387d797cf, $$efe05e40-19ac-43bd-9ce2-26fe4583ac00], "ComponentGroups": [], "SystemVisible": True, "RequiredComponents": [$$ec40c355-a265-4b9c-b6e6-83ab1060855c, $$0b7af747-3203-4a3d-8505-2e0387d797cf], "ExcludedComponentTemplates": [], "Attributes": {"PhysicsTypeDisplayString": "Fluids", "Start from available data": "True", "SolverTypeDisplayString": "FLUENT", "IsCreated": "True", "VOLATILE:SystemName": "FFF 3"}, "SystemType": "Fluid Flow (Fluent with Fluent Meshing)", "HeaderText": "Fluid Flow (Fluent with Fluent Meshing)", "SystemTypeAbbreviation": "FFF", "UniqueSystemDirectoryName": "FFF-3", "Physics": ["Fluids"], "AnalysisType": None, "SystemHelpId": "wb2sb_FluidFlowWithFluentMeshing", "AdditionalSystemHelpId": None, "IsParametric": False, "CreatedFromTemplate": $$e7784d2e-83af-4443-bf84-1aa232ad3c48, "Notes": None, "LayoutChildren": [$$6cdfdc60-6d28-4957-97a0-e3d13d56ed13], "LayoutIndex": 2}</member-data>
+        <properties-setByUserFlag-data valType="String">["DisplayText"]</properties-setByUserFlag-data>
+      </Object>
+      <Object Name="/Schematic/System:FFF 4" Version="1.0">
+        <class-type valType="String">System</class-type>
+        <object-name valType="String">FFF 4</object-name>
+        <member-data valType="String">{"DisplayText": "a6", "Components": [$$98c3bb84-4a8c-4081-adb4-6afa66e018e9, $$4c209fa2-b730-49bb-bb35-927c5ab50039, $$0c352167-2423-4c38-80b8-dd4e216a5707, $$635deb36-7248-453f-8e43-1beb7c4269fe, $$db83f955-0295-422c-929f-a49edfcb6052], "ComponentGroups": [], "SystemVisible": True, "RequiredComponents": [$$0c352167-2423-4c38-80b8-dd4e216a5707, $$635deb36-7248-453f-8e43-1beb7c4269fe], "ExcludedComponentTemplates": [], "Attributes": {"PhysicsTypeDisplayString": "Fluids", "Start from available data": "True", "SolverTypeDisplayString": "FLUENT", "IsCreated": "True", "VOLATILE:SystemName": "FFF 4"}, "SystemType": "Fluid Flow (Fluent with Fluent Meshing)", "HeaderText": "Fluid Flow (Fluent with Fluent Meshing)", "SystemTypeAbbreviation": "FFF", "UniqueSystemDirectoryName": "FFF-4", "Physics": ["Fluids"], "AnalysisType": None, "SystemHelpId": "wb2sb_FluidFlowWithFluentMeshing", "AdditionalSystemHelpId": None, "IsParametric": False, "CreatedFromTemplate": $$e7784d2e-83af-4443-bf84-1aa232ad3c48, "Notes": None, "LayoutChildren": [$$8893dbbf-2ec4-4d8b-9ddc-d99f10ec6ab9], "LayoutIndex": 0}</member-data>
+        <properties-setByUserFlag-data valType="String">["DisplayText"]</properties-setByUserFlag-data>
+      </Object>
+      <Object Name="/Schematic/System:FFF 5" Version="1.0">
+        <class-type valType="String">System</class-type>
+        <object-name valType="String">FFF 5</object-name>
+        <member-data valType="String">{"DisplayText": "a7", "Components": [$$d36e003f-8a04-4aa9-92a7-6ae59ae56b38, $$61188401-949f-41a2-a1c7-4786400e00fd, $$332540a8-08e0-44cf-9b3c-1e8904d4dc8c, $$3caac5e3-7d57-47ac-807b-11307d630fae, $$8475435b-24e6-4f5f-902e-bbc0cececc99], "ComponentGroups": [], "SystemVisible": True, "RequiredComponents": [$$332540a8-08e0-44cf-9b3c-1e8904d4dc8c, $$3caac5e3-7d57-47ac-807b-11307d630fae], "ExcludedComponentTemplates": [], "Attributes": {"PhysicsTypeDisplayString": "Fluids", "Start from available data": "True", "SolverTypeDisplayString": "FLUENT", "IsCreated": "True", "VOLATILE:SystemName": "FFF 5"}, "SystemType": "Fluid Flow (Fluent with Fluent Meshing)", "HeaderText": "Fluid Flow (Fluent with Fluent Meshing)", "SystemTypeAbbreviation": "FFF", "UniqueSystemDirectoryName": "FFF-5", "Physics": ["Fluids"], "AnalysisType": None, "SystemHelpId": "wb2sb_FluidFlowWithFluentMeshing", "AdditionalSystemHelpId": None, "IsParametric": False, "CreatedFromTemplate": $$e7784d2e-83af-4443-bf84-1aa232ad3c48, "Notes": None, "LayoutChildren": [], "LayoutIndex": 0}</member-data>
+        <properties-setByUserFlag-data valType="String">["DisplayText"]</properties-setByUserFlag-data>
+      </Object>
+      <Object Name="/Schematic/System:FFF 6" Version="1.0">
+        <class-type valType="String">System</class-type>
+        <object-name valType="String">FFF 6</object-name>
+        <member-data valType="String">{"DisplayText": "a8", "Components": [$$a83399da-e5bb-4640-ae35-1accf7cac3da, $$edd52c58-e534-4bc1-922f-6b7e99fd3f59, $$ea3c759e-6c03-4db9-b505-3314c2c4443e, $$e3a81946-6726-4e11-97dd-bdb32f7b63f2, $$c77eb625-663b-4aec-9f5a-e147bdbca035], "ComponentGroups": [], "SystemVisible": True, "RequiredComponents": [$$ea3c759e-6c03-4db9-b505-3314c2c4443e, $$e3a81946-6726-4e11-97dd-bdb32f7b63f2], "ExcludedComponentTemplates": [], "Attributes": {"PhysicsTypeDisplayString": "Fluids", "Start from available data": "True", "SolverTypeDisplayString": "FLUENT", "IsCreated": "True", "VOLATILE:SystemName": "FFF 6"}, "SystemType": "Fluid Flow (Fluent with Fluent Meshing)", "HeaderText": "Fluid Flow (Fluent with Fluent Meshing)", "SystemTypeAbbreviation": "FFF", "UniqueSystemDirectoryName": "FFF-6", "Physics": ["Fluids"], "AnalysisType": None, "SystemHelpId": "wb2sb_FluidFlowWithFluentMeshing", "AdditionalSystemHelpId": None, "IsParametric": False, "CreatedFromTemplate": $$e7784d2e-83af-4443-bf84-1aa232ad3c48, "Notes": None, "LayoutChildren": [$$ee4ac41a-ca8c-484b-a23d-a8bf28df3c0e], "LayoutIndex": 3}</member-data>
+        <properties-setByUserFlag-data valType="String">["DisplayText"]</properties-setByUserFlag-data>
+      </Object>
+      <Object Name="/Schematic/System:FFF 7" Version="1.0">
+        <class-type valType="String">System</class-type>
+        <object-name valType="String">FFF 7</object-name>
+        <member-data valType="String">{"DisplayText": "a9", "Components": [$$783f3f6e-5bf8-47a1-b926-558ab7dce32b, $$29dccac6-0bd2-45ac-8448-b1ba86d3f2ee, $$617f1225-62d6-4f5f-b37d-488391da8b16, $$c10574df-4d6d-43ef-a093-92687da4c1f2, $$eefa6ed2-bbc1-4aa4-b878-f3d1370c4ed6], "ComponentGroups": [], "SystemVisible": True, "RequiredComponents": [$$617f1225-62d6-4f5f-b37d-488391da8b16, $$c10574df-4d6d-43ef-a093-92687da4c1f2], "ExcludedComponentTemplates": [], "Attributes": {"PhysicsTypeDisplayString": "Fluids", "Start from available data": "True", "SolverTypeDisplayString": "FLUENT", "IsCreated": "True", "VOLATILE:SystemName": "FFF 7"}, "SystemType": "Fluid Flow (Fluent with Fluent Meshing)", "HeaderText": "Fluid Flow (Fluent with Fluent Meshing)", "SystemTypeAbbreviation": "FFF", "UniqueSystemDirectoryName": "FFF-7", "Physics": ["Fluids"], "AnalysisType": None, "SystemHelpId": "wb2sb_FluidFlowWithFluentMeshing", "AdditionalSystemHelpId": None, "IsParametric": False, "CreatedFromTemplate": $$e7784d2e-83af-4443-bf84-1aa232ad3c48, "Notes": None, "LayoutChildren": [$$64256fc9-095a-4c82-9f65-dbb862a95a4f], "LayoutIndex": 0}</member-data>
+        <properties-setByUserFlag-data valType="String">["DisplayText"]</properties-setByUserFlag-data>
+      </Object>
+      <Object Name="/Schematic/System:FFF 8" Version="1.0">
+        <class-type valType="String">System</class-type>
+        <object-name valType="String">FFF 8</object-name>
+        <member-data valType="String">{"DisplayText": "a10", "Components": [$$88fddc90-0bd2-44b6-bd61-c911e03af61a, $$30ed216d-e62e-44c7-8777-c5352ae2181e, $$e9dc2590-ec00-4349-9d22-4f4a00b90e4d, $$82a801e9-08f3-4709-86c1-67fb5d4b3bc7, $$95aff696-f68e-462d-9883-9c298f0f86dd], "ComponentGroups": [], "SystemVisible": True, "RequiredComponents": [$$e9dc2590-ec00-4349-9d22-4f4a00b90e4d, $$82a801e9-08f3-4709-86c1-67fb5d4b3bc7], "ExcludedComponentTemplates": [], "Attributes": {"PhysicsTypeDisplayString": "Fluids", "Start from available data": "True", "SolverTypeDisplayString": "FLUENT", "IsCreated": "True", "VOLATILE:SystemName": "FFF 8"}, "SystemType": "Fluid Flow (Fluent with Fluent Meshing)", "HeaderText": "Fluid Flow (Fluent with Fluent Meshing)", "SystemTypeAbbreviation": "FFF", "UniqueSystemDirectoryName": "FFF-8", "Physics": ["Fluids"], "AnalysisType": None, "SystemHelpId": "wb2sb_FluidFlowWithFluentMeshing", "AdditionalSystemHelpId": None, "IsParametric": False, "CreatedFromTemplate": $$e7784d2e-83af-4443-bf84-1aa232ad3c48, "Notes": None, "LayoutChildren": [], "LayoutIndex": 0}</member-data>
+        <properties-setByUserFlag-data valType="String">["DisplayText"]</properties-setByUserFlag-data>
+      </Object>
+      <Object Name="/Schematic/System:FFF 9" Version="1.0">
+        <class-type valType="String">System</class-type>
+        <object-name valType="String">FFF 9</object-name>
+        <member-data valType="String">{"DisplayText": "base", "Components": [$$fba34465-7d7d-46b3-b8c7-b49df8b27d6c, $$e14082b7-1888-4c34-9057-0c3be07aabc9, $$d6f0d5e2-1bbd-4c53-b7a7-45541244aea8, $$5f9c7130-c847-4753-a04f-4a95f4f1e3a1, $$1b20d7f4-2cc4-436b-b81a-6a4fb13954e9], "ComponentGroups": [], "SystemVisible": True, "RequiredComponents": [$$d6f0d5e2-1bbd-4c53-b7a7-45541244aea8, $$5f9c7130-c847-4753-a04f-4a95f4f1e3a1], "ExcludedComponentTemplates": [], "Attributes": {"PhysicsTypeDisplayString": "Fluids", "Start from available data": "True", "SolverTypeDisplayString": "FLUENT", "IsCreated": "True", "VOLATILE:SystemName": "FFF 9"}, "SystemType": "Fluid Flow (Fluent with Fluent Meshing)", "HeaderText": "Fluid Flow (Fluent with Fluent Meshing)", "SystemTypeAbbreviation": "FFF", "UniqueSystemDirectoryName": "FFF-9", "Physics": ["Fluids"], "AnalysisType": None, "SystemHelpId": "wb2sb_FluidFlowWithFluentMeshing", "AdditionalSystemHelpId": None, "IsParametric": False, "CreatedFromTemplate": $$e7784d2e-83af-4443-bf84-1aa232ad3c48, "Notes": None, "LayoutChildren": [], "LayoutIndex": 0}</member-data>
+        <properties-setByUserFlag-data valType="String">["DisplayText"]</properties-setByUserFlag-data>
+      </Object>
+      <Object Name="/Schematic/SchematicSettings:Schematic Settings" Version="1.0">
+        <class-type valType="String">SchematicSettings</class-type>
+        <object-name valType="String">Schematic Settings</object-name>
+        <member-data valType="String">{"DisplayText": "Schematic Settings", "WireBundling": False, "ShowSystemCoordinates": True, "Notes": None, "SuspendCollectingRSMResult": False}</member-data>
+      </Object>
+      <Object Name="/Schematic/DesignPointSolveSettings:Design Points Update Settings" Version="1.0">
+        <class-type valType="String">DesignPointSolveSettings</class-type>
+        <object-name valType="String">Design Points Update Settings</object-name>
+        <member-data valType="String">{"DisplayText": "Design Points Update Settings", "UpdateOption": "Foreground", "RsmUserString": None, "ConfiguredQueue": {"OptionIcons": None, "OptionLabels": "Local", "Options": "Local", "ReadOnlyOptions": None, "OptionFeatureFlags": None, "OptionFilterFlags": None, "OptionLicenseFlags": None, "Value": "Local"}, "RsmJobName": "Workbench", "UpdateMethod": "Foreground", "UpdateOrder": "UpdateFromCurrentDesignPoint", "PreRSMUpdate": "Geometry", "PartialUpdate": "None", "RetainPartialUpdate": "None", "ComponentExecutionMode": "Serial", "NumberOfCoresPerJob": 2, "RetainFailedDesignPoints": False, "DesignPointRetainedOrExportedUpdate": "Parameters", "DesignPointUpdateTimeout": 0, "JobStatusCheckIntervalInSeconds": 20, "NumberOfJobsToBeCreated": 1, "NumberOfTasksToBeCreated": 1}</member-data>
+      </Object>
+      <Object Name="/Schematic/Bookkeeper:Schematic bookkeeper" Version="1.0">
+        <class-type valType="String">Bookkeeper</class-type>
+        <object-name valType="String">Schematic bookkeeper</object-name>
+        <member-data valType="String">{"DisplayText": "Schematic bookkeeper", "UpfrontLicenseCheckoutSelection": []}</member-data>
+      </Object>
+      <Object Name="/Schematic/CustomProjectTemplate:FSI: Fluid Flow (CFX) -&gt; Static Structural" Version="1.0">
+        <class-type valType="String">CustomProjectTemplate</class-type>
+        <object-name valType="String">FSI: Fluid Flow (CFX) -&gt; Static Structural</object-name>
+        <member-data valType="String">{"DisplayText": "FSI: Fluid Flow (CFX) -&gt; Static Structural", "SystemTemplates": [$$0db857fd-805d-4372-a353-94334e5b625a, $$cb389a03-871d-4ec4-b61d-89937605177f], "SystemNames": ["Fluid Flow (CFX)", "Static Structural (ANSYS)"], "ToolboxGroup": "Custom Systems", "AdditionalSystemHelpId": None, "PostCreationSteps": [["Share", "Fluid Flow (CFX):Geometry", "Static Structural (ANSYS):Geometry"], ["Connect", "Fluid Flow (CFX):Solution:CFXTransferResultsTemplate", "Static Structural (ANSYS):Setup"]], "LayoutIndices": {"Fluid Flow (CFX)": 1, "Static Structural (ANSYS)": 0}, "LayoutChildren": {"Fluid Flow (CFX)": ["Static Structural (ANSYS)"]}, "Attributes": {}, "SystemDisplayTexts": {}, "DisabledOnPlatform": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/CustomProjectTemplate:FSI: Fluid Flow (FLUENT) -&gt; Static Structural" Version="1.0">
+        <class-type valType="String">CustomProjectTemplate</class-type>
+        <object-name valType="String">FSI: Fluid Flow (FLUENT) -&gt; Static Structural</object-name>
+        <member-data valType="String">{"DisplayText": "FSI: Fluid Flow (FLUENT) -&gt; Static Structural", "SystemTemplates": [$$5eead5b9-1fa3-42f4-b501-b4be9c8ecdd5, $$cb389a03-871d-4ec4-b61d-89937605177f], "SystemNames": ["Fluid Flow (FLUENT)", "Static Structural (ANSYS)"], "ToolboxGroup": "Custom Systems", "AdditionalSystemHelpId": None, "PostCreationSteps": [["Share", "Fluid Flow (FLUENT):Geometry", "Static Structural (ANSYS):Geometry"], ["Connect", "Fluid Flow (FLUENT):Solution", "Static Structural (ANSYS):Setup"]], "LayoutIndices": {"Fluid Flow (FLUENT)": 1, "Static Structural (ANSYS)": 0}, "LayoutChildren": {"Fluid Flow (FLUENT)": ["Static Structural (ANSYS)"]}, "Attributes": {}, "SystemDisplayTexts": {}, "DisabledOnPlatform": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/CustomProjectTemplate:Thermal-Stress" Version="1.0">
+        <class-type valType="String">CustomProjectTemplate</class-type>
+        <object-name valType="String">Thermal-Stress</object-name>
+        <member-data valType="String">{"DisplayText": "Thermal-Stress", "SystemTemplates": [$$12231855-77e4-4eab-ae0e-cb2e2e4a6420, $$cb389a03-871d-4ec4-b61d-89937605177f], "SystemNames": ["Steady-State Thermal (ANSYS)", "Static Structural (ANSYS)"], "ToolboxGroup": "Custom Systems", "AdditionalSystemHelpId": None, "PostCreationSteps": [["Share", "Steady-State Thermal (ANSYS):Engineering Data", "Static Structural (ANSYS):Engineering Data"], ["Share", "Steady-State Thermal (ANSYS):Geometry", "Static Structural (ANSYS):Geometry"], ["Share", "Steady-State Thermal (ANSYS):Model", "Static Structural (ANSYS):Model"], ["Connect", "Steady-State Thermal (ANSYS):Solution", "Static Structural (ANSYS):Setup"]], "LayoutIndices": {"Steady-State Thermal (ANSYS)": 1, "Static Structural (ANSYS)": 0}, "LayoutChildren": {"Steady-State Thermal (ANSYS)": ["Static Structural (ANSYS)"]}, "Attributes": {}, "SystemDisplayTexts": {}, "DisabledOnPlatform": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/CustomProjectTemplate:Pre-Stress Modal" Version="1.0">
+        <class-type valType="String">CustomProjectTemplate</class-type>
+        <object-name valType="String">Pre-Stress Modal</object-name>
+        <member-data valType="String">{"DisplayText": "Pre-Stress Modal", "SystemTemplates": [$$cb389a03-871d-4ec4-b61d-89937605177f, $$0a13f3f6-2254-43b7-9fe9-7dc980114125], "SystemNames": ["Static Structural (ANSYS)", "Modal (ANSYS)"], "ToolboxGroup": "Custom Systems", "AdditionalSystemHelpId": None, "PostCreationSteps": [["Share", "Static Structural (ANSYS):Engineering Data", "Modal (ANSYS):Engineering Data"], ["Share", "Static Structural (ANSYS):Geometry", "Modal (ANSYS):Geometry"], ["Share", "Static Structural (ANSYS):Model", "Modal (ANSYS):Model"], ["Connect", "Static Structural (ANSYS):Solution", "Modal (ANSYS):Setup"]], "LayoutIndices": {"Static Structural (ANSYS)": 1, "Modal (ANSYS)": 0}, "LayoutChildren": {"Static Structural (ANSYS)": ["Modal (ANSYS)"]}, "Attributes": {}, "SystemDisplayTexts": {}, "DisabledOnPlatform": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/CustomProjectTemplate:Random Vibration" Version="1.0">
+        <class-type valType="String">CustomProjectTemplate</class-type>
+        <object-name valType="String">Random Vibration</object-name>
+        <member-data valType="String">{"DisplayText": "Random Vibration", "SystemTemplates": [$$0a13f3f6-2254-43b7-9fe9-7dc980114125, $$9658aca2-17cc-4572-b712-839a98b77aed], "SystemNames": ["Modal (ANSYS)", "Random Vibration (ANSYS)"], "ToolboxGroup": "Custom Systems", "AdditionalSystemHelpId": None, "PostCreationSteps": [["Share", "Modal (ANSYS):Engineering Data", "Random Vibration (ANSYS):Engineering Data"], ["Share", "Modal (ANSYS):Geometry", "Random Vibration (ANSYS):Geometry"], ["Share", "Modal (ANSYS):Model", "Random Vibration (ANSYS):Model"], ["Connect", "Modal (ANSYS):Solution", "Random Vibration (ANSYS):Setup"]], "LayoutIndices": {"Modal (ANSYS)": 1, "Random Vibration (ANSYS)": 0}, "LayoutChildren": {"Modal (ANSYS)": ["Random Vibration (ANSYS)"]}, "Attributes": {}, "SystemDisplayTexts": {}, "DisabledOnPlatform": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/CustomProjectTemplate:Response Spectrum" Version="1.0">
+        <class-type valType="String">CustomProjectTemplate</class-type>
+        <object-name valType="String">Response Spectrum</object-name>
+        <member-data valType="String">{"DisplayText": "Response Spectrum", "SystemTemplates": [$$0a13f3f6-2254-43b7-9fe9-7dc980114125, $$47533e8e-03ea-4313-8e1e-09b230a4ef27], "SystemNames": ["Modal (ANSYS)", "Response Spectrum (ANSYS)"], "ToolboxGroup": "Custom Systems", "AdditionalSystemHelpId": None, "PostCreationSteps": [["Share", "Modal (ANSYS):Engineering Data", "Response Spectrum (ANSYS):Engineering Data"], ["Share", "Modal (ANSYS):Geometry", "Response Spectrum (ANSYS):Geometry"], ["Share", "Modal (ANSYS):Model", "Response Spectrum (ANSYS):Model"], ["Connect", "Modal (ANSYS):Solution", "Response Spectrum (ANSYS):Setup"]], "LayoutIndices": {"Modal (ANSYS)": 1, "Response Spectrum (ANSYS)": 0}, "LayoutChildren": {"Modal (ANSYS)": ["Response Spectrum (ANSYS)"]}, "Attributes": {}, "SystemDisplayTexts": {}, "DisabledOnPlatform": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/CustomProjectTemplate:AM DED Process" Version="1.0">
+        <class-type valType="String">CustomProjectTemplate</class-type>
+        <object-name valType="String">AM DED Process</object-name>
+        <member-data valType="String">{"DisplayText": "AM DED Process", "SystemTemplates": [$$59f75a45-544d-477c-9e61-d42be0f74122, $$cb389a03-871d-4ec4-b61d-89937605177f], "SystemNames": ["Transient Thermal (ANSYS)", "Static Structural (ANSYS)"], "ToolboxGroup": "Custom Systems", "AdditionalSystemHelpId": None, "PostCreationSteps": [["Share", "Transient Thermal (ANSYS):Engineering Data", "Static Structural (ANSYS):Engineering Data"], ["Share", "Transient Thermal (ANSYS):Geometry", "Static Structural (ANSYS):Geometry"], ["Share", "Transient Thermal (ANSYS):Model", "Static Structural (ANSYS):Model"]], "LayoutIndices": {"Transient Thermal (ANSYS)": 1, "Static Structural (ANSYS)": 0}, "LayoutChildren": {"Transient Thermal (ANSYS)": ["Static Structural (ANSYS)"]}, "Attributes": {"Transient Thermal (ANSYS)": {"IsAMDEDSystem": "True"}, "Static Structural (ANSYS)": {"IsAMDEDSystem": "True"}}, "SystemDisplayTexts": {"Transient Thermal (ANSYS)": "AM DED Thermal", "Static Structural (ANSYS)": "AM DED Structural"}, "DisabledOnPlatform": "Linux"}</member-data>
+      </Object>
+      <Object Name="/Schematic/CustomProjectTemplate:AM LPBF Thermal-Structural" Version="1.0">
+        <class-type valType="String">CustomProjectTemplate</class-type>
+        <object-name valType="String">AM LPBF Thermal-Structural</object-name>
+        <member-data valType="String">{"DisplayText": "AM LPBF Thermal-Structural", "SystemTemplates": [$$59f75a45-544d-477c-9e61-d42be0f74122, $$cb389a03-871d-4ec4-b61d-89937605177f], "SystemNames": ["Transient Thermal (ANSYS)", "Static Structural (ANSYS)"], "ToolboxGroup": "Custom Systems", "AdditionalSystemHelpId": None, "PostCreationSteps": [["Share", "Transient Thermal (ANSYS):Engineering Data", "Static Structural (ANSYS):Engineering Data"], ["Share", "Transient Thermal (ANSYS):Geometry", "Static Structural (ANSYS):Geometry"], ["Share", "Transient Thermal (ANSYS):Model", "Static Structural (ANSYS):Model"], ["Connect", "Transient Thermal (ANSYS):Solution", "Static Structural (ANSYS):Setup"]], "LayoutIndices": {"Transient Thermal (ANSYS)": 1, "Static Structural (ANSYS)": 0}, "LayoutChildren": {"Transient Thermal (ANSYS)": ["Static Structural (ANSYS)"]}, "Attributes": {"Transient Thermal (ANSYS)": {"IsAMSystem": "True"}, "Static Structural (ANSYS)": {"IsAMSystem": "True"}}, "SystemDisplayTexts": {"Transient Thermal (ANSYS)": "AM LPBF Thermal", "Static Structural (ANSYS)": "AM LPBF Structural"}, "DisabledOnPlatform": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/CustomProjectTemplate:AM LPBF Inherent Strain" Version="1.0">
+        <class-type valType="String">CustomProjectTemplate</class-type>
+        <object-name valType="String">AM LPBF Inherent Strain</object-name>
+        <member-data valType="String">{"DisplayText": "AM LPBF Inherent Strain", "SystemTemplates": [$$cb389a03-871d-4ec4-b61d-89937605177f], "SystemNames": ["Static Structural (ANSYS)"], "ToolboxGroup": "Custom Systems", "AdditionalSystemHelpId": None, "PostCreationSteps": [], "LayoutIndices": {}, "LayoutChildren": {}, "Attributes": {"Static Structural (ANSYS)": {"IsAMSystem": "True"}}, "SystemDisplayTexts": {"Static Structural (ANSYS)": "AM LPBF Inherent Strain"}, "DisabledOnPlatform": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Geometry" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Geometry</object-name>
+        <member-data valType="String">{"DisplayText": "Geometry", "ImageName": "cad_spaceclaim", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Geometry", "_overwrittenUpdatable": None, "Template": $$40b9662c-ef41-4b79-9658-e5bd5adfe6e5, "InSystem": $$5f008643-a162-43e7-a0ac-ffdf462fefb9, "MasterSources": {"Sources": []}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Mesh" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Mesh</object-name>
+        <member-data valType="String">{"DisplayText": "Mesh", "ImageName": "meshobj", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Mesh", "_overwrittenUpdatable": None, "Template": $$5e17de7c-2724-418a-b317-251a34503ff6, "InSystem": $$5f008643-a162-43e7-a0ac-ffdf462fefb9, "MasterSources": {"Sources": [[{"DataType": "Geometry", "Component": $$8614e4d1-fb9d-40d9-b7ed-44dfe2c9de28, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Setup" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Setup</object-name>
+        <member-data valType="String">{"DisplayText": "Setup", "ImageName": "setup", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Setup", "_overwrittenUpdatable": None, "Template": $$bf374823-d937-4ea7-ba19-fa644049a1a9, "InSystem": $$5f008643-a162-43e7-a0ac-ffdf462fefb9, "MasterSources": {"Sources": [[{"DataType": "FluentTGridMesh", "Component": $$778c1d6c-7261-4cce-99db-1782c64b9b99, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Solution" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Solution</object-name>
+        <member-data valType="String">{"DisplayText": "Solution", "ImageName": "solution", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Solution", "_overwrittenUpdatable": None, "Template": $$91d39d7e-2254-434b-a8fa-0c95f5d001cc, "InSystem": $$5f008643-a162-43e7-a0ac-ffdf462fefb9, "MasterSources": {"Sources": [[{"DataType": "FluentSetup", "Component": $$a64c324b-9758-4929-8f02-37fe1741f3ec, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": "FLUENT", "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Results" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Results</object-name>
+        <member-data valType="String">{"DisplayText": "Results", "ImageName": "results", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Results", "_overwrittenUpdatable": None, "Template": $$89420910-743e-4619-a8fd-0a383a2777ea, "InSystem": $$5f008643-a162-43e7-a0ac-ffdf462fefb9, "MasterSources": {"Sources": [[{"DataType": "FluentSolution", "Component": $$09e75b5a-7dd0-4ddb-8236-8ca34e576a10, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": "", "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Geometry 1" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Geometry 1</object-name>
+        <member-data valType="String">{"DisplayText": "Geometry", "ImageName": "cad_spaceclaim", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Geometry 1", "_overwrittenUpdatable": None, "Template": $$40b9662c-ef41-4b79-9658-e5bd5adfe6e5, "InSystem": $$103bbd73-115d-4f4c-a563-aa8dd0928c11, "MasterSources": {"Sources": []}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Mesh 1" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Mesh 1</object-name>
+        <member-data valType="String">{"DisplayText": "Mesh", "ImageName": "meshobj", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Mesh 1", "_overwrittenUpdatable": None, "Template": $$5e17de7c-2724-418a-b317-251a34503ff6, "InSystem": $$103bbd73-115d-4f4c-a563-aa8dd0928c11, "MasterSources": {"Sources": [[{"DataType": "Geometry", "Component": $$041bf285-a959-4a1d-bdb3-bad97357d1e0, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Setup 1" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Setup 1</object-name>
+        <member-data valType="String">{"DisplayText": "Setup", "ImageName": "setup", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Setup 1", "_overwrittenUpdatable": None, "Template": $$bf374823-d937-4ea7-ba19-fa644049a1a9, "InSystem": $$103bbd73-115d-4f4c-a563-aa8dd0928c11, "MasterSources": {"Sources": [[{"DataType": "FluentTGridMesh", "Component": $$e90db0f8-e28f-486a-a5af-69c24b776a89, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Solution 1" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Solution 1</object-name>
+        <member-data valType="String">{"DisplayText": "Solution", "ImageName": "solution", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Solution 1", "_overwrittenUpdatable": None, "Template": $$91d39d7e-2254-434b-a8fa-0c95f5d001cc, "InSystem": $$103bbd73-115d-4f4c-a563-aa8dd0928c11, "MasterSources": {"Sources": [[{"DataType": "FluentSetup", "Component": $$bc0971d2-d642-4ea0-9268-64f7325570c2, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": "FLUENT", "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Results 1" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Results 1</object-name>
+        <member-data valType="String">{"DisplayText": "Results", "ImageName": "results", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Results 1", "_overwrittenUpdatable": None, "Template": $$89420910-743e-4619-a8fd-0a383a2777ea, "InSystem": $$103bbd73-115d-4f4c-a563-aa8dd0928c11, "MasterSources": {"Sources": [[{"DataType": "FluentSolution", "Component": $$b49af633-a1d2-4da6-8f7c-7b6e40fd2ca0, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": "", "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Geometry 2" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Geometry 2</object-name>
+        <member-data valType="String">{"DisplayText": "Geometry", "ImageName": "cad_spaceclaim", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Geometry 2", "_overwrittenUpdatable": None, "Template": $$40b9662c-ef41-4b79-9658-e5bd5adfe6e5, "InSystem": $$619d205c-a8fe-41cd-8e06-779a35863318, "MasterSources": {"Sources": []}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Mesh 2" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Mesh 2</object-name>
+        <member-data valType="String">{"DisplayText": "Mesh", "ImageName": "meshobj", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Mesh 2", "_overwrittenUpdatable": None, "Template": $$5e17de7c-2724-418a-b317-251a34503ff6, "InSystem": $$619d205c-a8fe-41cd-8e06-779a35863318, "MasterSources": {"Sources": [[{"DataType": "Geometry", "Component": $$58bfdf16-67f2-430f-94b3-01031fbb8c2d, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Setup 2" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Setup 2</object-name>
+        <member-data valType="String">{"DisplayText": "Setup", "ImageName": "setup", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Setup 2", "_overwrittenUpdatable": None, "Template": $$bf374823-d937-4ea7-ba19-fa644049a1a9, "InSystem": $$619d205c-a8fe-41cd-8e06-779a35863318, "MasterSources": {"Sources": [[{"DataType": "FluentTGridMesh", "Component": $$9424a04b-538e-4288-b33f-1b2084339a61, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Solution 2" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Solution 2</object-name>
+        <member-data valType="String">{"DisplayText": "Solution", "ImageName": "solution", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Solution 2", "_overwrittenUpdatable": None, "Template": $$91d39d7e-2254-434b-a8fa-0c95f5d001cc, "InSystem": $$619d205c-a8fe-41cd-8e06-779a35863318, "MasterSources": {"Sources": [[{"DataType": "FluentSetup", "Component": $$484cb1c7-3ee6-4d2b-a612-0622430a7c0b, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": "FLUENT", "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Results 2" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Results 2</object-name>
+        <member-data valType="String">{"DisplayText": "Results", "ImageName": "results", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Results 2", "_overwrittenUpdatable": None, "Template": $$89420910-743e-4619-a8fd-0a383a2777ea, "InSystem": $$619d205c-a8fe-41cd-8e06-779a35863318, "MasterSources": {"Sources": [[{"DataType": "FluentSolution", "Component": $$52861817-808e-4521-ade6-4823b948db15, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": "", "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Geometry 3" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Geometry 3</object-name>
+        <member-data valType="String">{"DisplayText": "Geometry", "ImageName": "cad_spaceclaim", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Geometry 3", "_overwrittenUpdatable": None, "Template": $$40b9662c-ef41-4b79-9658-e5bd5adfe6e5, "InSystem": $$e4dd69ff-92b0-4461-a909-5e4564269d9f, "MasterSources": {"Sources": []}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Mesh 3" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Mesh 3</object-name>
+        <member-data valType="String">{"DisplayText": "Mesh", "ImageName": "meshobj", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Mesh 3", "_overwrittenUpdatable": None, "Template": $$5e17de7c-2724-418a-b317-251a34503ff6, "InSystem": $$e4dd69ff-92b0-4461-a909-5e4564269d9f, "MasterSources": {"Sources": [[{"DataType": "Geometry", "Component": $$16f627b4-bd7f-44cb-b227-cd41224a30c6, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Setup 3" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Setup 3</object-name>
+        <member-data valType="String">{"DisplayText": "Setup", "ImageName": "setup", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Setup 3", "_overwrittenUpdatable": None, "Template": $$bf374823-d937-4ea7-ba19-fa644049a1a9, "InSystem": $$e4dd69ff-92b0-4461-a909-5e4564269d9f, "MasterSources": {"Sources": [[{"DataType": "FluentTGridMesh", "Component": $$9fa437dd-6121-40f6-9ecd-86ea74997ebb, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Solution 3" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Solution 3</object-name>
+        <member-data valType="String">{"DisplayText": "Solution", "ImageName": "solution", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Solution 3", "_overwrittenUpdatable": None, "Template": $$91d39d7e-2254-434b-a8fa-0c95f5d001cc, "InSystem": $$e4dd69ff-92b0-4461-a909-5e4564269d9f, "MasterSources": {"Sources": [[{"DataType": "FluentSetup", "Component": $$ec40c355-a265-4b9c-b6e6-83ab1060855c, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": "FLUENT", "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Results 3" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Results 3</object-name>
+        <member-data valType="String">{"DisplayText": "Results", "ImageName": "results", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Results 3", "_overwrittenUpdatable": None, "Template": $$89420910-743e-4619-a8fd-0a383a2777ea, "InSystem": $$e4dd69ff-92b0-4461-a909-5e4564269d9f, "MasterSources": {"Sources": [[{"DataType": "FluentSolution", "Component": $$0b7af747-3203-4a3d-8505-2e0387d797cf, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": "", "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Geometry 4" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Geometry 4</object-name>
+        <member-data valType="String">{"DisplayText": "Geometry", "ImageName": "cad_spaceclaim", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Geometry 4", "_overwrittenUpdatable": None, "Template": $$40b9662c-ef41-4b79-9658-e5bd5adfe6e5, "InSystem": $$6cdfdc60-6d28-4957-97a0-e3d13d56ed13, "MasterSources": {"Sources": []}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Mesh 4" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Mesh 4</object-name>
+        <member-data valType="String">{"DisplayText": "Mesh", "ImageName": "meshobj", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Mesh 4", "_overwrittenUpdatable": None, "Template": $$5e17de7c-2724-418a-b317-251a34503ff6, "InSystem": $$6cdfdc60-6d28-4957-97a0-e3d13d56ed13, "MasterSources": {"Sources": [[{"DataType": "Geometry", "Component": $$98c3bb84-4a8c-4081-adb4-6afa66e018e9, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Setup 4" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Setup 4</object-name>
+        <member-data valType="String">{"DisplayText": "Setup", "ImageName": "setup", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Setup 4", "_overwrittenUpdatable": None, "Template": $$bf374823-d937-4ea7-ba19-fa644049a1a9, "InSystem": $$6cdfdc60-6d28-4957-97a0-e3d13d56ed13, "MasterSources": {"Sources": [[{"DataType": "FluentTGridMesh", "Component": $$4c209fa2-b730-49bb-bb35-927c5ab50039, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Solution 4" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Solution 4</object-name>
+        <member-data valType="String">{"DisplayText": "Solution", "ImageName": "solution", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Solution 4", "_overwrittenUpdatable": None, "Template": $$91d39d7e-2254-434b-a8fa-0c95f5d001cc, "InSystem": $$6cdfdc60-6d28-4957-97a0-e3d13d56ed13, "MasterSources": {"Sources": [[{"DataType": "FluentSetup", "Component": $$0c352167-2423-4c38-80b8-dd4e216a5707, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": "FLUENT", "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Results 4" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Results 4</object-name>
+        <member-data valType="String">{"DisplayText": "Results", "ImageName": "results", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Results 4", "_overwrittenUpdatable": None, "Template": $$89420910-743e-4619-a8fd-0a383a2777ea, "InSystem": $$6cdfdc60-6d28-4957-97a0-e3d13d56ed13, "MasterSources": {"Sources": [[{"DataType": "FluentSolution", "Component": $$635deb36-7248-453f-8e43-1beb7c4269fe, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": "", "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Geometry 5" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Geometry 5</object-name>
+        <member-data valType="String">{"DisplayText": "Geometry", "ImageName": "cad_spaceclaim", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Geometry 5", "_overwrittenUpdatable": None, "Template": $$40b9662c-ef41-4b79-9658-e5bd5adfe6e5, "InSystem": $$8893dbbf-2ec4-4d8b-9ddc-d99f10ec6ab9, "MasterSources": {"Sources": []}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Mesh 5" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Mesh 5</object-name>
+        <member-data valType="String">{"DisplayText": "Mesh", "ImageName": "meshobj", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Mesh 5", "_overwrittenUpdatable": None, "Template": $$5e17de7c-2724-418a-b317-251a34503ff6, "InSystem": $$8893dbbf-2ec4-4d8b-9ddc-d99f10ec6ab9, "MasterSources": {"Sources": [[{"DataType": "Geometry", "Component": $$d36e003f-8a04-4aa9-92a7-6ae59ae56b38, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Setup 5" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Setup 5</object-name>
+        <member-data valType="String">{"DisplayText": "Setup", "ImageName": "setup", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Setup 5", "_overwrittenUpdatable": None, "Template": $$bf374823-d937-4ea7-ba19-fa644049a1a9, "InSystem": $$8893dbbf-2ec4-4d8b-9ddc-d99f10ec6ab9, "MasterSources": {"Sources": [[{"DataType": "FluentTGridMesh", "Component": $$61188401-949f-41a2-a1c7-4786400e00fd, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Solution 5" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Solution 5</object-name>
+        <member-data valType="String">{"DisplayText": "Solution", "ImageName": "solution", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Solution 5", "_overwrittenUpdatable": None, "Template": $$91d39d7e-2254-434b-a8fa-0c95f5d001cc, "InSystem": $$8893dbbf-2ec4-4d8b-9ddc-d99f10ec6ab9, "MasterSources": {"Sources": [[{"DataType": "FluentSetup", "Component": $$332540a8-08e0-44cf-9b3c-1e8904d4dc8c, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": "FLUENT", "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Results 5" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Results 5</object-name>
+        <member-data valType="String">{"DisplayText": "Results", "ImageName": "results", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Results 5", "_overwrittenUpdatable": None, "Template": $$89420910-743e-4619-a8fd-0a383a2777ea, "InSystem": $$8893dbbf-2ec4-4d8b-9ddc-d99f10ec6ab9, "MasterSources": {"Sources": [[{"DataType": "FluentSolution", "Component": $$3caac5e3-7d57-47ac-807b-11307d630fae, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": "", "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Geometry 6" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Geometry 6</object-name>
+        <member-data valType="String">{"DisplayText": "Geometry", "ImageName": "cad_spaceclaim", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Geometry 6", "_overwrittenUpdatable": None, "Template": $$40b9662c-ef41-4b79-9658-e5bd5adfe6e5, "InSystem": $$07bfbfed-8c61-44e9-ae5e-cdb426c5c83b, "MasterSources": {"Sources": []}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Mesh 6" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Mesh 6</object-name>
+        <member-data valType="String">{"DisplayText": "Mesh", "ImageName": "meshobj", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Mesh 6", "_overwrittenUpdatable": None, "Template": $$5e17de7c-2724-418a-b317-251a34503ff6, "InSystem": $$07bfbfed-8c61-44e9-ae5e-cdb426c5c83b, "MasterSources": {"Sources": [[{"DataType": "Geometry", "Component": $$a83399da-e5bb-4640-ae35-1accf7cac3da, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Setup 6" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Setup 6</object-name>
+        <member-data valType="String">{"DisplayText": "Setup", "ImageName": "setup", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Setup 6", "_overwrittenUpdatable": None, "Template": $$bf374823-d937-4ea7-ba19-fa644049a1a9, "InSystem": $$07bfbfed-8c61-44e9-ae5e-cdb426c5c83b, "MasterSources": {"Sources": [[{"DataType": "FluentTGridMesh", "Component": $$edd52c58-e534-4bc1-922f-6b7e99fd3f59, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Solution 6" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Solution 6</object-name>
+        <member-data valType="String">{"DisplayText": "Solution", "ImageName": "solution", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Solution 6", "_overwrittenUpdatable": None, "Template": $$91d39d7e-2254-434b-a8fa-0c95f5d001cc, "InSystem": $$07bfbfed-8c61-44e9-ae5e-cdb426c5c83b, "MasterSources": {"Sources": [[{"DataType": "FluentSetup", "Component": $$ea3c759e-6c03-4db9-b505-3314c2c4443e, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": "FLUENT", "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Results 6" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Results 6</object-name>
+        <member-data valType="String">{"DisplayText": "Results", "ImageName": "results", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Results 6", "_overwrittenUpdatable": None, "Template": $$89420910-743e-4619-a8fd-0a383a2777ea, "InSystem": $$07bfbfed-8c61-44e9-ae5e-cdb426c5c83b, "MasterSources": {"Sources": [[{"DataType": "FluentSolution", "Component": $$e3a81946-6726-4e11-97dd-bdb32f7b63f2, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": "", "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Geometry 7" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Geometry 7</object-name>
+        <member-data valType="String">{"DisplayText": "Geometry", "ImageName": "cad_spaceclaim", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Geometry 7", "_overwrittenUpdatable": None, "Template": $$40b9662c-ef41-4b79-9658-e5bd5adfe6e5, "InSystem": $$ee4ac41a-ca8c-484b-a23d-a8bf28df3c0e, "MasterSources": {"Sources": []}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Mesh 7" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Mesh 7</object-name>
+        <member-data valType="String">{"DisplayText": "Mesh", "ImageName": "meshobj", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Mesh 7", "_overwrittenUpdatable": None, "Template": $$5e17de7c-2724-418a-b317-251a34503ff6, "InSystem": $$ee4ac41a-ca8c-484b-a23d-a8bf28df3c0e, "MasterSources": {"Sources": [[{"DataType": "Geometry", "Component": $$783f3f6e-5bf8-47a1-b926-558ab7dce32b, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Setup 7" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Setup 7</object-name>
+        <member-data valType="String">{"DisplayText": "Setup", "ImageName": "setup", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Setup 7", "_overwrittenUpdatable": None, "Template": $$bf374823-d937-4ea7-ba19-fa644049a1a9, "InSystem": $$ee4ac41a-ca8c-484b-a23d-a8bf28df3c0e, "MasterSources": {"Sources": [[{"DataType": "FluentTGridMesh", "Component": $$29dccac6-0bd2-45ac-8448-b1ba86d3f2ee, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Solution 7" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Solution 7</object-name>
+        <member-data valType="String">{"DisplayText": "Solution", "ImageName": "solution", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Solution 7", "_overwrittenUpdatable": None, "Template": $$91d39d7e-2254-434b-a8fa-0c95f5d001cc, "InSystem": $$ee4ac41a-ca8c-484b-a23d-a8bf28df3c0e, "MasterSources": {"Sources": [[{"DataType": "FluentSetup", "Component": $$617f1225-62d6-4f5f-b37d-488391da8b16, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": "FLUENT", "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Results 7" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Results 7</object-name>
+        <member-data valType="String">{"DisplayText": "Results", "ImageName": "results", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Results 7", "_overwrittenUpdatable": None, "Template": $$89420910-743e-4619-a8fd-0a383a2777ea, "InSystem": $$ee4ac41a-ca8c-484b-a23d-a8bf28df3c0e, "MasterSources": {"Sources": [[{"DataType": "FluentSolution", "Component": $$c10574df-4d6d-43ef-a093-92687da4c1f2, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": "", "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Geometry 8" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Geometry 8</object-name>
+        <member-data valType="String">{"DisplayText": "Geometry", "ImageName": "cad_spaceclaim", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Geometry 8", "_overwrittenUpdatable": None, "Template": $$40b9662c-ef41-4b79-9658-e5bd5adfe6e5, "InSystem": $$64256fc9-095a-4c82-9f65-dbb862a95a4f, "MasterSources": {"Sources": []}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Mesh 8" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Mesh 8</object-name>
+        <member-data valType="String">{"DisplayText": "Mesh", "ImageName": "meshobj", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Mesh 8", "_overwrittenUpdatable": None, "Template": $$5e17de7c-2724-418a-b317-251a34503ff6, "InSystem": $$64256fc9-095a-4c82-9f65-dbb862a95a4f, "MasterSources": {"Sources": [[{"DataType": "Geometry", "Component": $$88fddc90-0bd2-44b6-bd61-c911e03af61a, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Setup 8" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Setup 8</object-name>
+        <member-data valType="String">{"DisplayText": "Setup", "ImageName": "setup", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Setup 8", "_overwrittenUpdatable": None, "Template": $$bf374823-d937-4ea7-ba19-fa644049a1a9, "InSystem": $$64256fc9-095a-4c82-9f65-dbb862a95a4f, "MasterSources": {"Sources": [[{"DataType": "FluentTGridMesh", "Component": $$30ed216d-e62e-44c7-8777-c5352ae2181e, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Solution 8" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Solution 8</object-name>
+        <member-data valType="String">{"DisplayText": "Solution", "ImageName": "solution", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Solution 8", "_overwrittenUpdatable": None, "Template": $$91d39d7e-2254-434b-a8fa-0c95f5d001cc, "InSystem": $$64256fc9-095a-4c82-9f65-dbb862a95a4f, "MasterSources": {"Sources": [[{"DataType": "FluentSetup", "Component": $$e9dc2590-ec00-4349-9d22-4f4a00b90e4d, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": "FLUENT", "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Results 8" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Results 8</object-name>
+        <member-data valType="String">{"DisplayText": "Results", "ImageName": "results", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Results 8", "_overwrittenUpdatable": None, "Template": $$89420910-743e-4619-a8fd-0a383a2777ea, "InSystem": $$64256fc9-095a-4c82-9f65-dbb862a95a4f, "MasterSources": {"Sources": [[{"DataType": "FluentSolution", "Component": $$82a801e9-08f3-4709-86c1-67fb5d4b3bc7, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": "", "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Geometry 9" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Geometry 9</object-name>
+        <member-data valType="String">{"DisplayText": "Geometry", "ImageName": "cad_spaceclaim", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Geometry 9", "_overwrittenUpdatable": None, "Template": $$40b9662c-ef41-4b79-9658-e5bd5adfe6e5, "InSystem": $$a0e49351-8012-43e6-8096-dab5546464a4, "MasterSources": {"Sources": []}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Mesh 9" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Mesh 9</object-name>
+        <member-data valType="String">{"DisplayText": "Mesh", "ImageName": "meshobj", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Mesh 9", "_overwrittenUpdatable": None, "Template": $$5e17de7c-2724-418a-b317-251a34503ff6, "InSystem": $$a0e49351-8012-43e6-8096-dab5546464a4, "MasterSources": {"Sources": [[{"DataType": "Geometry", "Component": $$fba34465-7d7d-46b3-b8c7-b49df8b27d6c, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Setup 9" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Setup 9</object-name>
+        <member-data valType="String">{"DisplayText": "Setup", "ImageName": "setup", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Setup 9", "_overwrittenUpdatable": None, "Template": $$bf374823-d937-4ea7-ba19-fa644049a1a9, "InSystem": $$a0e49351-8012-43e6-8096-dab5546464a4, "MasterSources": {"Sources": [[{"DataType": "FluentTGridMesh", "Component": $$e14082b7-1888-4c34-9057-0c3be07aabc9, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Solution 9" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Solution 9</object-name>
+        <member-data valType="String">{"DisplayText": "Solution", "ImageName": "solution", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Solution 9", "_overwrittenUpdatable": None, "Template": $$91d39d7e-2254-434b-a8fa-0c95f5d001cc, "InSystem": $$a0e49351-8012-43e6-8096-dab5546464a4, "MasterSources": {"Sources": [[{"DataType": "FluentSetup", "Component": $$d6f0d5e2-1bbd-4c53-b7a7-45541244aea8, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": "FLUENT", "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Results 9" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Results 9</object-name>
+        <member-data valType="String">{"DisplayText": "Results", "ImageName": "results", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Results 9", "_overwrittenUpdatable": None, "Template": $$89420910-743e-4619-a8fd-0a383a2777ea, "InSystem": $$a0e49351-8012-43e6-8096-dab5546464a4, "MasterSources": {"Sources": [[{"DataType": "FluentSolution", "Component": $$5f9c7130-c847-4753-a04f-4a95f4f1e3a1, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": "", "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+    </Container>
+    <Container Name="ReportDataContainer" Version="1.0">
+      <container-type valType="String">Ansys.ProjectReporting.Addin:ReportDataContainer</container-type>
+      <static-id valType="String">ReportDataContainer</static-id>
+      <storage-scheme-id valType="String">version-1-format</storage-scheme-id>
+      <deleted-sources valType="String">[]</deleted-sources>
+      <last-updated valType="Int64">0</last-updated>
+      <last-modified-by-usage valType="String">{"Extrinsic": 1828, "Input": 1819, "Output": 1819}</last-modified-by-usage>
+      <outputs-generated-by-type valType="String">{}</outputs-generated-by-type>
+      <contains-significant-data valType="Boolean">false</contains-significant-data>
+    </Container>
+    <Container Name="Graphics" Version="1.0">
+      <container-type valType="String">Ansys.Graphics.GraphicsAddin:graphics</container-type>
+      <static-id valType="String">Graphics</static-id>
+      <storage-scheme-id valType="String">version-1-format</storage-scheme-id>
+      <deleted-sources valType="String">[]</deleted-sources>
+      <last-updated valType="Int64">0</last-updated>
+      <last-modified-by-usage valType="String">{"Extrinsic": 1829, "Input": 1829, "Output": 1829}</last-modified-by-usage>
+      <outputs-generated-by-type valType="String">{}</outputs-generated-by-type>
+      <contains-significant-data valType="Boolean">false</contains-significant-data>
+    </Container>
+    <Container Name="Units" Version="1.0">
+      <container-type valType="String">Ansys.Units.Commands.Addin:Units</container-type>
+      <static-id valType="String">Units</static-id>
+      <storage-scheme-id valType="String">version-1-format</storage-scheme-id>
+      <deleted-sources valType="String">[]</deleted-sources>
+      <last-updated valType="Int64">0</last-updated>
+      <last-modified-by-usage valType="String">{"Extrinsic": 1830, "Input": 1832, "Output": 1830}</last-modified-by-usage>
+      <outputs-generated-by-type valType="String">{}</outputs-generated-by-type>
+      <contains-significant-data valType="Boolean">false</contains-significant-data>
+      <Object Name="/Units/UnitSystemProjectSettings:UnitSystemProjectSettings" Version="1.0">
+        <class-type valType="String">UnitSystemProjectSettings</class-type>
+        <object-name valType="String">UnitSystemProjectSettings</object-name>
+        <member-data valType="String">{"DisplayText": "UnitSystemProjectSettings", "DataContainerUnitSystemRegistry": {}}</member-data>
+      </Object>
+      <Object Name="/Units/UnitSystem:UnitSys" Version="1.0">
+        <class-type valType="String">UnitSystem</class-type>
+        <object-name valType="String">UnitSys</object-name>
+        <member-data valType="String">{"DisplayText": "Metric (kg,mm,s,°C,mA,N,mV)", "ChangedQuantityUnits": {"Current": "mA", "Length": "mm", "Temperature": "C", "Electric Charge": "mcoulomb", "Energy": "mJ", "Pressure": "MPa", "Voltage": "mV", "MAPDL Enthalpy": "mJ mm^-3", "Acceleration": "mm s^-2", "Area": "mm^2", "Compressibility": "MPa^-1", "Concentration": "mm^-3", "Current Transfer Coefficient": "mA mm^-2 mV^-1", "Density": "kg mm^-3", "Density Derivative": "mm^-2 s^2", "Dynamic Viscosity": "MPa s", "Electric Charge Density": "mcoulomb mm^-3", "Electric Current Density": "mA mm^-2", "Electric Current Source": "mA mm^-3", "Electric Field": "mV mm^-1", "Electrical Conductivity": "S mm^-1", "Electrical Permittivity": "microfarad mm^-1", "Electrical Resistivity": "ohm mm", "Energy Source": "W mm^-3", "Energy Source Coefficient": "W mm^-3 C^-1", "Enthalpy Variance": "mm^4 s^-4", "Epsilon": "mm^2 s^-3", "Epsilon Flux": "W mm^-2 s^-1", "Epsilon Flux Coefficient": "kg mm^-2 s^-2", "Epsilon Source": "W mm^-3 s^-1", "Epsilon Source Coefficient": "kg mm^-3 s^-2", "Flame Surface Density Source": "mm^-1 s^-1", "Fracture Energy": "mJ mm^-2", "Heat Flux in": "W mm^-2", "Heat Transfer Coefficient": "W mm^-2 C^-1", "Interphase Transfer Coefficient": "kg mm^-2 s^-1", "Inverse Area": "mm^-2", "Inverse Length": "mm^-1", "k": "mm^2 s^-2", "k Flux": "W mm^-2", "k Flux Coefficient": "kg mm^-2 s^-1", "k Source": "W mm^-3", "k Source Coefficient": "kg mm^-3 s^-1", "Kinematic Diffusivity": "mm^2 s^-1", "Magnetic Field": "mA mm^-1", "Magnetic Field Intensity": "mA mm^-1", "Magnetic Flux": "mWb", "Magnetic Flux Density": "mT", "Magnetic Induction": "mT", "Magnetic Potential": "mT mm", "Magnetic Permeability": "mH mm^-1", "Mass Concentration": "kg mm^-3", "Mass Concentration Rate": "kg mm^-3 s^-1", "Mass Flux": "kg s^-1 mm^-2", "Mass Flux Coefficient": "kg s^-1 mm^-2", "Mass Flux Pressure Coefficient": "kg s^-1 mm^-2 MPa^-1", "Mass Per Area": "kg mm^-2", "Mass Source": "kg s^-1 mm^-3", "Mass Source Coefficient": "kg s^-1 mm^-3", "Mass Source Pressure Coefficient": "kg s^-1 mm^-3 MPa^-1", "Total Mass Source Pressure Coefficient": "kg s^-1 MPa^-1", "Material Impedance": "kg mm^-2 s^-1", "Molar Concentration": "mol mm^-3", "Molar Concentration Henry Coefficient": "MPa mm^3 mol^-1", "Molar Concentration Rate": "mol mm^-3 s^-1", "Molar Energy": "mJ mol^-1", "Molar Entropy": "mJ mol^-1 C^-1", "Molar Volume": "mm^3 mol^-1", "Moment": "N mm", "Momentum Source": "kg mm^-2 s^-2", "Momentum Source Lin Coeff": "kg mm^-3 s^-1", "Momentum Source Quad Coeff": "kg mm^-4", "Normalized Value": "mm mm^-1", "Omega Source": "kg mm^-3 s^-2", "Pressure Gradient": "MPa mm^-1", "Molar Mass": "kg mol^-1", "Seebeck Coefficient": "mV C^-1", "Shock Velocity": "s mm^-1", "Soot Cross Coefficient": "mm^3 mol^-1 s^-1", "Specific Energy": "mJ kg^-1", "Specific Enthalpy": "mJ kg^-1", "Specific Entropy": "mJ kg^-1 C^-1", "Specific Flame Surface Density": "mm^2 kg^-1", "Specific Heat Capacity": "mJ kg^-1 C^-1", "Specific Volume": "kg^-1 mm^3", "Surface Tension": "N mm^-1", "InvTemp1": "C^-1", "InvTemp2": "C^-2", "InvTemp3": "C^-3", "InvTemp4": "C^-4", "Temperature Gradient": "C mm^-1", "Temperature Variance Source": "kg mm^-3 s^-1 K^2", "Thermal Conductivity": "W mm^-1 C^-1", "Thermal Expansivity": "C^-1", "Torque": "N mm", "Total Radiative Intensity": "W mm^-2 sr^-1", "Turbulent Heat Flux": "mm^3 s^-3", "Velocity": "mm s^-1", "Volume": "mm^3", "Volumetric": "kg mm^-3", "Volumetric Flow": "mm^3 s^-1", "Volumetric Flow in": "mm^3 s^-1", "Number Source": "mm^-3 s^-1", "Capacitance": "microfarad", "Electric Conductance Per Unit Area": "S mm^-2", "Electric Flux Density": "mcoulomb mm^-2", "Energy Density by Mass": "mJ kg^-1", "Force Intensity": "N mm^-1", "Gasket Stiffness": "MPa mm^-1", "Heat Flux": "W mm^-2", "Heat Generation": "W mm^-3", "Inductance": "mH", "Inverse Stress": "MPa^-1", "Moment of Inertia of Area": "mm^2 mm^2", "Moment of Inertia of Mass": "kg mm^2", "PSD Acceleration": "mm^2 s^-4 Hz^-1", "PSD Displacement": "mm^2 Hz^-1", "PSD Moment": "N^2 mm^2 Hz^-1", "PSD Pressure": "MPa^2 Hz^-1", "PSD Strain": "mm^2 mm^-2 Hz^-1", "PSD Stress": "MPa^2 Hz^-1", "PSD Velocity": "mm^2 s^-2 Hz^-1", "Relative Permeability": "mH mH^-1", "Relative Permittivity": "microfarad microfarad^-1", "Rotational Damping": "N mm s rad^-1", "Rotational Stiffness": "N mm rad^-1", "Section Modulus": "mm^3", "Specific Weight": "N mm^-3", "Stiffness": "N mm^-1", "Strain": "mm mm^-1", "Strength": "MPa", "Stress": "MPa", "Stress Intensity Factor": "MPa mm^0.5", "Stress Per Temperature": "MPa C^-1", "Temperature Difference": "C", "Translational Damping": "N s mm^-1", "Warping Factor": "mm^6", "Contact Resistance": "mm^2 s kg^-1", "Density Derivative wrt Pressure": "mm^-2 s^2", "Density Derivative wrt Temperature": "kg mm^-3 C^-1", "Dielectric Contact Resistance": "microfarad^-1 mm^2", "Electric Charge Transfer Coefficient": "microfarad mm^-2", "Electrical Contact Resistance": "S^-1 mm^2", "Pressure Derivative wrt Temperature": "MPa C^-1", "Pressure Derivative wrt Volume": "MPa kg mm^-3", "Surface Charge Density": "mA s mm^-2", "Thermal Capacitance": "mJ C^-1", "Thermal Conductance": "W C^-1", "Thermal Contact Resistance": "W^-1 mm^2 C", "Torsional Spring Constant": "N mm radian^-1", "Fracture Energy Rate": "mJ mm^-2 s^-1", "Surface Power Density": "W mm^-2", "Force Density": "N mm^-3", "Surface Force Density": "N mm^-2", "Mass Flow Rate Per Area": "kg s^-1 mm^-2", "Mass Flow Rate Per Length": "kg s^-1 mm^-1", "Mass Flow Rate Per Volume": "kg s^-1 mm^-3", "Piezoelectric Stress Coefficient": "coulomb mm^-2", "Mass Per Length": "kg mm^-1", "Mass Source Rate Per Area": "kg s^-2 mm^-2", "Mass Source Rate Per Length": "kg s^-2 mm^-1", "Mass Source Rate Per Volume": "kg s^-2 mm^-3", "Thermal Compliance": "W C", "Length Per Cycle": "mm cycle^-1"}, "UnitSystemName": "NMM_STANDARD", "BaseUnitSystemName": "SI", "IsProjectUnitSystem": True, "IsDefault": False}</member-data>
+      </Object>
+    </Container>
+    <Container Name="HpsContainer" Version="1.0">
+      <container-type valType="String">Ansys.HPS.Addin:HpsContainer</container-type>
+      <static-id valType="String">HpsContainer</static-id>
+      <storage-scheme-id valType="String">version-1-format</storage-scheme-id>
+      <deleted-sources valType="String">[]</deleted-sources>
+      <last-updated valType="Int64">0</last-updated>
+      <last-modified-by-usage valType="String">{"Extrinsic": 1836, "Input": 1833, "Output": 1833}</last-modified-by-usage>
+      <outputs-generated-by-type valType="String">{}</outputs-generated-by-type>
+      <contains-significant-data valType="Boolean">false</contains-significant-data>
+      <Object Name="/HpsContainer/HpsSettings:HPS Settings Entity" Version="1.0">
+        <class-type valType="String">HpsSettings</class-type>
+        <object-name valType="String">HPS Settings Entity</object-name>
+        <member-data valType="String">{"DisplayText": "HPS Settings Entity", "ServerUrl": "https://localhost:8443/hps", "ServerUserName": None, "ServerPassword": None, "ProjectId": None, "ExecutionTime": 300, "UpdateDesignPointInSteps": False}</member-data>
+      </Object>
+      <Object Name="/HpsContainer/HpsProjectIdMap:HPS ProjectId Map Entity" Version="1.0">
+        <class-type valType="String">HpsProjectIdMap</class-type>
+        <object-name valType="String">HPS ProjectId Map Entity</object-name>
+        <member-data valType="String">{"DisplayText": "HPS ProjectId Map Entity", "HpsProjectIdMap": {}}</member-data>
+      </Object>
+    </Container>
+    <Container Name="PyAddinManager" Version="1.0">
+      <container-type valType="String">Ansys.PyAddin.Core.Addin:ManagerContainer</container-type>
+      <static-id valType="String">PyAddinManager</static-id>
+      <storage-scheme-id valType="String">version-1-format</storage-scheme-id>
+      <deleted-sources valType="String">[]</deleted-sources>
+      <last-updated valType="Int64">0</last-updated>
+      <last-modified-by-usage valType="String">{"Extrinsic": 1837, "Input": 1838, "Output": 1837}</last-modified-by-usage>
+      <outputs-generated-by-type valType="String">{}</outputs-generated-by-type>
+      <contains-significant-data valType="Boolean">false</contains-significant-data>
+      <Object Name="/PyAddinManager/ManagerDataObject:PyAddins" Version="1.0">
+        <class-type valType="String">ManagerDataObject</class-type>
+        <object-name valType="String">PyAddins</object-name>
+        <member-data valType="String">{"DisplayText": "PyAddins", "PyAddins": {}}</member-data>
+      </Object>
+    </Container>
+  </Containers>
+</Storage>

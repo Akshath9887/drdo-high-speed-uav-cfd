@@ -1,0 +1,13 @@
+# ANSYS large binary mesh/solution caches
+*.cas.h5
+*.dat.h5
+*.msh.h5
+*.rst
+*.mechdb
+*.agdb
+*.bak
+*.FCBak
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
